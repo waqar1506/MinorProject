@@ -1,0 +1,6482 @@
+[
+  {
+    "zone_id": "1773f192-5ef8-4ba4-bd7b-5fecc16cede5",
+    "station_id": "STATION-1773f192",
+    "timestamp": "2026-09-09T11:48:13.859696",
+    "intensity_mmhr": 0.81,
+    "accumulated_mm": 0.81,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "1773f192-5ef8-4ba4-bd7b-5fecc16cede5",
+    "station_id": "STATION-1773f192",
+    "timestamp": "2026-09-09T10:48:13.859696",
+    "intensity_mmhr": 0.78,
+    "accumulated_mm": 0.78,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "1773f192-5ef8-4ba4-bd7b-5fecc16cede5",
+    "station_id": "STATION-1773f192",
+    "timestamp": "2026-09-09T09:48:13.859696",
+    "intensity_mmhr": 1.58,
+    "accumulated_mm": 1.58,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "1773f192-5ef8-4ba4-bd7b-5fecc16cede5",
+    "station_id": "STATION-1773f192",
+    "timestamp": "2026-09-09T08:48:13.859696",
+    "intensity_mmhr": 9.78,
+    "accumulated_mm": 9.78,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "1773f192-5ef8-4ba4-bd7b-5fecc16cede5",
+    "station_id": "STATION-1773f192",
+    "timestamp": "2026-09-09T07:48:13.859696",
+    "intensity_mmhr": 6.48,
+    "accumulated_mm": 6.48,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "1773f192-5ef8-4ba4-bd7b-5fecc16cede5",
+    "station_id": "STATION-1773f192",
+    "timestamp": "2026-09-09T06:48:13.859696",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "1773f192-5ef8-4ba4-bd7b-5fecc16cede5",
+    "station_id": "STATION-1773f192",
+    "timestamp": "2026-09-09T05:48:13.859696",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "1773f192-5ef8-4ba4-bd7b-5fecc16cede5",
+    "station_id": "STATION-1773f192",
+    "timestamp": "2026-09-09T04:48:13.859696",
+    "intensity_mmhr": 2.39,
+    "accumulated_mm": 2.39,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "1773f192-5ef8-4ba4-bd7b-5fecc16cede5",
+    "station_id": "STATION-1773f192",
+    "timestamp": "2026-09-09T03:48:13.859696",
+    "intensity_mmhr": 6.45,
+    "accumulated_mm": 6.45,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "1773f192-5ef8-4ba4-bd7b-5fecc16cede5",
+    "station_id": "STATION-1773f192",
+    "timestamp": "2026-09-09T02:48:13.859696",
+    "intensity_mmhr": 1.27,
+    "accumulated_mm": 1.27,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "1773f192-5ef8-4ba4-bd7b-5fecc16cede5",
+    "station_id": "STATION-1773f192",
+    "timestamp": "2026-09-09T01:48:13.859696",
+    "intensity_mmhr": 6.47,
+    "accumulated_mm": 6.47,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "1773f192-5ef8-4ba4-bd7b-5fecc16cede5",
+    "station_id": "STATION-1773f192",
+    "timestamp": "2026-09-09T00:48:13.859696",
+    "intensity_mmhr": 2.89,
+    "accumulated_mm": 2.89,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "1773f192-5ef8-4ba4-bd7b-5fecc16cede5",
+    "station_id": "STATION-1773f192",
+    "timestamp": "2026-09-08T23:48:13.859696",
+    "intensity_mmhr": 14.96,
+    "accumulated_mm": 14.96,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "1773f192-5ef8-4ba4-bd7b-5fecc16cede5",
+    "station_id": "STATION-1773f192",
+    "timestamp": "2026-09-08T22:48:13.859696",
+    "intensity_mmhr": 5.06,
+    "accumulated_mm": 5.06,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "1773f192-5ef8-4ba4-bd7b-5fecc16cede5",
+    "station_id": "STATION-1773f192",
+    "timestamp": "2026-09-08T21:48:13.859696",
+    "intensity_mmhr": 5.59,
+    "accumulated_mm": 5.59,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "1773f192-5ef8-4ba4-bd7b-5fecc16cede5",
+    "station_id": "STATION-1773f192",
+    "timestamp": "2026-09-08T20:48:13.859696",
+    "intensity_mmhr": 1.01,
+    "accumulated_mm": 1.01,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "1773f192-5ef8-4ba4-bd7b-5fecc16cede5",
+    "station_id": "STATION-1773f192",
+    "timestamp": "2026-09-08T19:48:13.859696",
+    "intensity_mmhr": 1.8,
+    "accumulated_mm": 1.8,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "1773f192-5ef8-4ba4-bd7b-5fecc16cede5",
+    "station_id": "STATION-1773f192",
+    "timestamp": "2026-09-08T18:48:13.859696",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "1773f192-5ef8-4ba4-bd7b-5fecc16cede5",
+    "station_id": "STATION-1773f192",
+    "timestamp": "2026-09-08T17:48:13.859696",
+    "intensity_mmhr": 20.75,
+    "accumulated_mm": 20.75,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "1773f192-5ef8-4ba4-bd7b-5fecc16cede5",
+    "station_id": "STATION-1773f192",
+    "timestamp": "2026-09-08T16:48:13.859696",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "1773f192-5ef8-4ba4-bd7b-5fecc16cede5",
+    "station_id": "STATION-1773f192",
+    "timestamp": "2026-09-08T15:48:13.859696",
+    "intensity_mmhr": 0.4,
+    "accumulated_mm": 0.4,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "1773f192-5ef8-4ba4-bd7b-5fecc16cede5",
+    "station_id": "STATION-1773f192",
+    "timestamp": "2026-09-08T14:48:13.859696",
+    "intensity_mmhr": 5.84,
+    "accumulated_mm": 5.84,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "1773f192-5ef8-4ba4-bd7b-5fecc16cede5",
+    "station_id": "STATION-1773f192",
+    "timestamp": "2026-09-08T13:48:13.859696",
+    "intensity_mmhr": 11.99,
+    "accumulated_mm": 11.99,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "1773f192-5ef8-4ba4-bd7b-5fecc16cede5",
+    "station_id": "STATION-1773f192",
+    "timestamp": "2026-09-08T12:48:13.859696",
+    "intensity_mmhr": 1.19,
+    "accumulated_mm": 1.19,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "9a8d3b1e-035f-4b5a-b61a-14867a2ecf0e",
+    "station_id": "STATION-9a8d3b1e",
+    "timestamp": "2026-09-09T11:48:13.859696",
+    "intensity_mmhr": 3.18,
+    "accumulated_mm": 3.18,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "9a8d3b1e-035f-4b5a-b61a-14867a2ecf0e",
+    "station_id": "STATION-9a8d3b1e",
+    "timestamp": "2026-09-09T10:48:13.859696",
+    "intensity_mmhr": 10.92,
+    "accumulated_mm": 10.92,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "9a8d3b1e-035f-4b5a-b61a-14867a2ecf0e",
+    "station_id": "STATION-9a8d3b1e",
+    "timestamp": "2026-09-09T09:48:13.859696",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "9a8d3b1e-035f-4b5a-b61a-14867a2ecf0e",
+    "station_id": "STATION-9a8d3b1e",
+    "timestamp": "2026-09-09T08:48:13.859696",
+    "intensity_mmhr": 2.41,
+    "accumulated_mm": 2.41,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "9a8d3b1e-035f-4b5a-b61a-14867a2ecf0e",
+    "station_id": "STATION-9a8d3b1e",
+    "timestamp": "2026-09-09T07:48:13.859696",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "9a8d3b1e-035f-4b5a-b61a-14867a2ecf0e",
+    "station_id": "STATION-9a8d3b1e",
+    "timestamp": "2026-09-09T06:48:13.859696",
+    "intensity_mmhr": 1.87,
+    "accumulated_mm": 1.87,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "9a8d3b1e-035f-4b5a-b61a-14867a2ecf0e",
+    "station_id": "STATION-9a8d3b1e",
+    "timestamp": "2026-09-09T05:48:13.859696",
+    "intensity_mmhr": 0.72,
+    "accumulated_mm": 0.72,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "9a8d3b1e-035f-4b5a-b61a-14867a2ecf0e",
+    "station_id": "STATION-9a8d3b1e",
+    "timestamp": "2026-09-09T04:48:13.859696",
+    "intensity_mmhr": 8.64,
+    "accumulated_mm": 8.64,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "9a8d3b1e-035f-4b5a-b61a-14867a2ecf0e",
+    "station_id": "STATION-9a8d3b1e",
+    "timestamp": "2026-09-09T03:48:13.859696",
+    "intensity_mmhr": 3.18,
+    "accumulated_mm": 3.18,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "9a8d3b1e-035f-4b5a-b61a-14867a2ecf0e",
+    "station_id": "STATION-9a8d3b1e",
+    "timestamp": "2026-09-09T02:48:13.859696",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "9a8d3b1e-035f-4b5a-b61a-14867a2ecf0e",
+    "station_id": "STATION-9a8d3b1e",
+    "timestamp": "2026-09-09T01:48:13.859696",
+    "intensity_mmhr": 19.06,
+    "accumulated_mm": 19.06,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "9a8d3b1e-035f-4b5a-b61a-14867a2ecf0e",
+    "station_id": "STATION-9a8d3b1e",
+    "timestamp": "2026-09-09T00:48:13.859696",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "9a8d3b1e-035f-4b5a-b61a-14867a2ecf0e",
+    "station_id": "STATION-9a8d3b1e",
+    "timestamp": "2026-09-08T23:48:13.859696",
+    "intensity_mmhr": 5.8,
+    "accumulated_mm": 5.8,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "9a8d3b1e-035f-4b5a-b61a-14867a2ecf0e",
+    "station_id": "STATION-9a8d3b1e",
+    "timestamp": "2026-09-08T22:48:13.859696",
+    "intensity_mmhr": 16.72,
+    "accumulated_mm": 16.72,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "9a8d3b1e-035f-4b5a-b61a-14867a2ecf0e",
+    "station_id": "STATION-9a8d3b1e",
+    "timestamp": "2026-09-08T21:48:13.859696",
+    "intensity_mmhr": 4.84,
+    "accumulated_mm": 4.84,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "9a8d3b1e-035f-4b5a-b61a-14867a2ecf0e",
+    "station_id": "STATION-9a8d3b1e",
+    "timestamp": "2026-09-08T20:48:13.859696",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "9a8d3b1e-035f-4b5a-b61a-14867a2ecf0e",
+    "station_id": "STATION-9a8d3b1e",
+    "timestamp": "2026-09-08T19:48:13.859696",
+    "intensity_mmhr": 0.57,
+    "accumulated_mm": 0.57,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "9a8d3b1e-035f-4b5a-b61a-14867a2ecf0e",
+    "station_id": "STATION-9a8d3b1e",
+    "timestamp": "2026-09-08T18:48:13.859696",
+    "intensity_mmhr": 4.18,
+    "accumulated_mm": 4.18,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "9a8d3b1e-035f-4b5a-b61a-14867a2ecf0e",
+    "station_id": "STATION-9a8d3b1e",
+    "timestamp": "2026-09-08T17:48:13.859696",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "9a8d3b1e-035f-4b5a-b61a-14867a2ecf0e",
+    "station_id": "STATION-9a8d3b1e",
+    "timestamp": "2026-09-08T16:48:13.859696",
+    "intensity_mmhr": 1.67,
+    "accumulated_mm": 1.67,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "9a8d3b1e-035f-4b5a-b61a-14867a2ecf0e",
+    "station_id": "STATION-9a8d3b1e",
+    "timestamp": "2026-09-08T15:48:13.859696",
+    "intensity_mmhr": 0.81,
+    "accumulated_mm": 0.81,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "9a8d3b1e-035f-4b5a-b61a-14867a2ecf0e",
+    "station_id": "STATION-9a8d3b1e",
+    "timestamp": "2026-09-08T14:48:13.859696",
+    "intensity_mmhr": 4.57,
+    "accumulated_mm": 4.57,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "9a8d3b1e-035f-4b5a-b61a-14867a2ecf0e",
+    "station_id": "STATION-9a8d3b1e",
+    "timestamp": "2026-09-08T13:48:13.859696",
+    "intensity_mmhr": 0.05,
+    "accumulated_mm": 0.05,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "9a8d3b1e-035f-4b5a-b61a-14867a2ecf0e",
+    "station_id": "STATION-9a8d3b1e",
+    "timestamp": "2026-09-08T12:48:13.859696",
+    "intensity_mmhr": 0.8,
+    "accumulated_mm": 0.8,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "1a4d0a4c-8245-46ae-8f33-890f0f5dc9c4",
+    "station_id": "STATION-1a4d0a4c",
+    "timestamp": "2026-09-09T11:48:13.860697",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "1a4d0a4c-8245-46ae-8f33-890f0f5dc9c4",
+    "station_id": "STATION-1a4d0a4c",
+    "timestamp": "2026-09-09T10:48:13.860697",
+    "intensity_mmhr": 12.67,
+    "accumulated_mm": 12.67,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "1a4d0a4c-8245-46ae-8f33-890f0f5dc9c4",
+    "station_id": "STATION-1a4d0a4c",
+    "timestamp": "2026-09-09T09:48:13.860697",
+    "intensity_mmhr": 9.72,
+    "accumulated_mm": 9.72,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "1a4d0a4c-8245-46ae-8f33-890f0f5dc9c4",
+    "station_id": "STATION-1a4d0a4c",
+    "timestamp": "2026-09-09T08:48:13.860697",
+    "intensity_mmhr": 1.15,
+    "accumulated_mm": 1.15,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "1a4d0a4c-8245-46ae-8f33-890f0f5dc9c4",
+    "station_id": "STATION-1a4d0a4c",
+    "timestamp": "2026-09-09T07:48:13.860697",
+    "intensity_mmhr": 9.04,
+    "accumulated_mm": 9.04,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "1a4d0a4c-8245-46ae-8f33-890f0f5dc9c4",
+    "station_id": "STATION-1a4d0a4c",
+    "timestamp": "2026-09-09T06:48:13.860697",
+    "intensity_mmhr": 0.73,
+    "accumulated_mm": 0.73,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "1a4d0a4c-8245-46ae-8f33-890f0f5dc9c4",
+    "station_id": "STATION-1a4d0a4c",
+    "timestamp": "2026-09-09T05:48:13.860697",
+    "intensity_mmhr": 1.11,
+    "accumulated_mm": 1.11,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "1a4d0a4c-8245-46ae-8f33-890f0f5dc9c4",
+    "station_id": "STATION-1a4d0a4c",
+    "timestamp": "2026-09-09T04:48:13.860697",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "1a4d0a4c-8245-46ae-8f33-890f0f5dc9c4",
+    "station_id": "STATION-1a4d0a4c",
+    "timestamp": "2026-09-09T03:48:13.860697",
+    "intensity_mmhr": 22.38,
+    "accumulated_mm": 22.38,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "1a4d0a4c-8245-46ae-8f33-890f0f5dc9c4",
+    "station_id": "STATION-1a4d0a4c",
+    "timestamp": "2026-09-09T02:48:13.860697",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "1a4d0a4c-8245-46ae-8f33-890f0f5dc9c4",
+    "station_id": "STATION-1a4d0a4c",
+    "timestamp": "2026-09-09T01:48:13.860697",
+    "intensity_mmhr": 13.33,
+    "accumulated_mm": 13.33,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "1a4d0a4c-8245-46ae-8f33-890f0f5dc9c4",
+    "station_id": "STATION-1a4d0a4c",
+    "timestamp": "2026-09-09T00:48:13.860697",
+    "intensity_mmhr": 8.91,
+    "accumulated_mm": 8.91,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "1a4d0a4c-8245-46ae-8f33-890f0f5dc9c4",
+    "station_id": "STATION-1a4d0a4c",
+    "timestamp": "2026-09-08T23:48:13.860697",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "1a4d0a4c-8245-46ae-8f33-890f0f5dc9c4",
+    "station_id": "STATION-1a4d0a4c",
+    "timestamp": "2026-09-08T22:48:13.860697",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "1a4d0a4c-8245-46ae-8f33-890f0f5dc9c4",
+    "station_id": "STATION-1a4d0a4c",
+    "timestamp": "2026-09-08T21:48:13.860697",
+    "intensity_mmhr": 2.36,
+    "accumulated_mm": 2.36,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "1a4d0a4c-8245-46ae-8f33-890f0f5dc9c4",
+    "station_id": "STATION-1a4d0a4c",
+    "timestamp": "2026-09-08T20:48:13.860697",
+    "intensity_mmhr": 2.18,
+    "accumulated_mm": 2.18,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "1a4d0a4c-8245-46ae-8f33-890f0f5dc9c4",
+    "station_id": "STATION-1a4d0a4c",
+    "timestamp": "2026-09-08T19:48:13.860697",
+    "intensity_mmhr": 6.3,
+    "accumulated_mm": 6.3,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "1a4d0a4c-8245-46ae-8f33-890f0f5dc9c4",
+    "station_id": "STATION-1a4d0a4c",
+    "timestamp": "2026-09-08T18:48:13.860697",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "1a4d0a4c-8245-46ae-8f33-890f0f5dc9c4",
+    "station_id": "STATION-1a4d0a4c",
+    "timestamp": "2026-09-08T17:48:13.860697",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "1a4d0a4c-8245-46ae-8f33-890f0f5dc9c4",
+    "station_id": "STATION-1a4d0a4c",
+    "timestamp": "2026-09-08T16:48:13.860697",
+    "intensity_mmhr": 0.24,
+    "accumulated_mm": 0.24,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "1a4d0a4c-8245-46ae-8f33-890f0f5dc9c4",
+    "station_id": "STATION-1a4d0a4c",
+    "timestamp": "2026-09-08T15:48:13.860697",
+    "intensity_mmhr": 7.36,
+    "accumulated_mm": 7.36,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "1a4d0a4c-8245-46ae-8f33-890f0f5dc9c4",
+    "station_id": "STATION-1a4d0a4c",
+    "timestamp": "2026-09-08T14:48:13.860697",
+    "intensity_mmhr": 1.46,
+    "accumulated_mm": 1.46,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "1a4d0a4c-8245-46ae-8f33-890f0f5dc9c4",
+    "station_id": "STATION-1a4d0a4c",
+    "timestamp": "2026-09-08T13:48:13.860697",
+    "intensity_mmhr": 19.14,
+    "accumulated_mm": 19.14,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "1a4d0a4c-8245-46ae-8f33-890f0f5dc9c4",
+    "station_id": "STATION-1a4d0a4c",
+    "timestamp": "2026-09-08T12:48:13.860697",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "9c62afe6-022c-4588-b190-0d7609f03e92",
+    "station_id": "STATION-9c62afe6",
+    "timestamp": "2026-09-09T11:48:13.860697",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "9c62afe6-022c-4588-b190-0d7609f03e92",
+    "station_id": "STATION-9c62afe6",
+    "timestamp": "2026-09-09T10:48:13.860697",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "9c62afe6-022c-4588-b190-0d7609f03e92",
+    "station_id": "STATION-9c62afe6",
+    "timestamp": "2026-09-09T09:48:13.860697",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "9c62afe6-022c-4588-b190-0d7609f03e92",
+    "station_id": "STATION-9c62afe6",
+    "timestamp": "2026-09-09T08:48:13.860697",
+    "intensity_mmhr": 4.73,
+    "accumulated_mm": 4.73,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "9c62afe6-022c-4588-b190-0d7609f03e92",
+    "station_id": "STATION-9c62afe6",
+    "timestamp": "2026-09-09T07:48:13.860697",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "9c62afe6-022c-4588-b190-0d7609f03e92",
+    "station_id": "STATION-9c62afe6",
+    "timestamp": "2026-09-09T06:48:13.860697",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "9c62afe6-022c-4588-b190-0d7609f03e92",
+    "station_id": "STATION-9c62afe6",
+    "timestamp": "2026-09-09T05:48:13.860697",
+    "intensity_mmhr": 9.37,
+    "accumulated_mm": 9.37,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "9c62afe6-022c-4588-b190-0d7609f03e92",
+    "station_id": "STATION-9c62afe6",
+    "timestamp": "2026-09-09T04:48:13.860697",
+    "intensity_mmhr": 2.27,
+    "accumulated_mm": 2.27,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "9c62afe6-022c-4588-b190-0d7609f03e92",
+    "station_id": "STATION-9c62afe6",
+    "timestamp": "2026-09-09T03:48:13.860697",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "9c62afe6-022c-4588-b190-0d7609f03e92",
+    "station_id": "STATION-9c62afe6",
+    "timestamp": "2026-09-09T02:48:13.860697",
+    "intensity_mmhr": 5.89,
+    "accumulated_mm": 5.89,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "9c62afe6-022c-4588-b190-0d7609f03e92",
+    "station_id": "STATION-9c62afe6",
+    "timestamp": "2026-09-09T01:48:13.860697",
+    "intensity_mmhr": 15.26,
+    "accumulated_mm": 15.26,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "9c62afe6-022c-4588-b190-0d7609f03e92",
+    "station_id": "STATION-9c62afe6",
+    "timestamp": "2026-09-09T00:48:13.860697",
+    "intensity_mmhr": 2.95,
+    "accumulated_mm": 2.95,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "9c62afe6-022c-4588-b190-0d7609f03e92",
+    "station_id": "STATION-9c62afe6",
+    "timestamp": "2026-09-08T23:48:13.860697",
+    "intensity_mmhr": 3.84,
+    "accumulated_mm": 3.84,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "9c62afe6-022c-4588-b190-0d7609f03e92",
+    "station_id": "STATION-9c62afe6",
+    "timestamp": "2026-09-08T22:48:13.860697",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "9c62afe6-022c-4588-b190-0d7609f03e92",
+    "station_id": "STATION-9c62afe6",
+    "timestamp": "2026-09-08T21:48:13.860697",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "9c62afe6-022c-4588-b190-0d7609f03e92",
+    "station_id": "STATION-9c62afe6",
+    "timestamp": "2026-09-08T20:48:13.860697",
+    "intensity_mmhr": 19.97,
+    "accumulated_mm": 19.97,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "9c62afe6-022c-4588-b190-0d7609f03e92",
+    "station_id": "STATION-9c62afe6",
+    "timestamp": "2026-09-08T19:48:13.860697",
+    "intensity_mmhr": 5.76,
+    "accumulated_mm": 5.76,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "9c62afe6-022c-4588-b190-0d7609f03e92",
+    "station_id": "STATION-9c62afe6",
+    "timestamp": "2026-09-08T18:48:13.860697",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "9c62afe6-022c-4588-b190-0d7609f03e92",
+    "station_id": "STATION-9c62afe6",
+    "timestamp": "2026-09-08T17:48:13.860697",
+    "intensity_mmhr": 4.47,
+    "accumulated_mm": 4.47,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "9c62afe6-022c-4588-b190-0d7609f03e92",
+    "station_id": "STATION-9c62afe6",
+    "timestamp": "2026-09-08T16:48:13.860697",
+    "intensity_mmhr": 3.14,
+    "accumulated_mm": 3.14,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "9c62afe6-022c-4588-b190-0d7609f03e92",
+    "station_id": "STATION-9c62afe6",
+    "timestamp": "2026-09-08T15:48:13.860697",
+    "intensity_mmhr": 14.95,
+    "accumulated_mm": 14.95,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "9c62afe6-022c-4588-b190-0d7609f03e92",
+    "station_id": "STATION-9c62afe6",
+    "timestamp": "2026-09-08T14:48:13.860697",
+    "intensity_mmhr": 6.15,
+    "accumulated_mm": 6.15,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "9c62afe6-022c-4588-b190-0d7609f03e92",
+    "station_id": "STATION-9c62afe6",
+    "timestamp": "2026-09-08T13:48:13.860697",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "9c62afe6-022c-4588-b190-0d7609f03e92",
+    "station_id": "STATION-9c62afe6",
+    "timestamp": "2026-09-08T12:48:13.860697",
+    "intensity_mmhr": 0.52,
+    "accumulated_mm": 0.52,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "e5f50cb6-17c9-4abd-b6a1-4cbd33f558a7",
+    "station_id": "STATION-e5f50cb6",
+    "timestamp": "2026-09-09T11:48:13.860697",
+    "intensity_mmhr": 6.7,
+    "accumulated_mm": 6.7,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "e5f50cb6-17c9-4abd-b6a1-4cbd33f558a7",
+    "station_id": "STATION-e5f50cb6",
+    "timestamp": "2026-09-09T10:48:13.860697",
+    "intensity_mmhr": 6.75,
+    "accumulated_mm": 6.75,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "e5f50cb6-17c9-4abd-b6a1-4cbd33f558a7",
+    "station_id": "STATION-e5f50cb6",
+    "timestamp": "2026-09-09T09:48:13.860697",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "e5f50cb6-17c9-4abd-b6a1-4cbd33f558a7",
+    "station_id": "STATION-e5f50cb6",
+    "timestamp": "2026-09-09T08:48:13.860697",
+    "intensity_mmhr": 0.03,
+    "accumulated_mm": 0.03,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "e5f50cb6-17c9-4abd-b6a1-4cbd33f558a7",
+    "station_id": "STATION-e5f50cb6",
+    "timestamp": "2026-09-09T07:48:13.860697",
+    "intensity_mmhr": 10.46,
+    "accumulated_mm": 10.46,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "e5f50cb6-17c9-4abd-b6a1-4cbd33f558a7",
+    "station_id": "STATION-e5f50cb6",
+    "timestamp": "2026-09-09T06:48:13.860697",
+    "intensity_mmhr": 11.78,
+    "accumulated_mm": 11.78,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "e5f50cb6-17c9-4abd-b6a1-4cbd33f558a7",
+    "station_id": "STATION-e5f50cb6",
+    "timestamp": "2026-09-09T05:48:13.860697",
+    "intensity_mmhr": 3.72,
+    "accumulated_mm": 3.72,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "e5f50cb6-17c9-4abd-b6a1-4cbd33f558a7",
+    "station_id": "STATION-e5f50cb6",
+    "timestamp": "2026-09-09T04:48:13.860697",
+    "intensity_mmhr": 0.04,
+    "accumulated_mm": 0.04,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "e5f50cb6-17c9-4abd-b6a1-4cbd33f558a7",
+    "station_id": "STATION-e5f50cb6",
+    "timestamp": "2026-09-09T03:48:13.860697",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "e5f50cb6-17c9-4abd-b6a1-4cbd33f558a7",
+    "station_id": "STATION-e5f50cb6",
+    "timestamp": "2026-09-09T02:48:13.860697",
+    "intensity_mmhr": 1.38,
+    "accumulated_mm": 1.38,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "e5f50cb6-17c9-4abd-b6a1-4cbd33f558a7",
+    "station_id": "STATION-e5f50cb6",
+    "timestamp": "2026-09-09T01:48:13.860697",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "e5f50cb6-17c9-4abd-b6a1-4cbd33f558a7",
+    "station_id": "STATION-e5f50cb6",
+    "timestamp": "2026-09-09T00:48:13.860697",
+    "intensity_mmhr": 0.16,
+    "accumulated_mm": 0.16,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "e5f50cb6-17c9-4abd-b6a1-4cbd33f558a7",
+    "station_id": "STATION-e5f50cb6",
+    "timestamp": "2026-09-08T23:48:13.860697",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "e5f50cb6-17c9-4abd-b6a1-4cbd33f558a7",
+    "station_id": "STATION-e5f50cb6",
+    "timestamp": "2026-09-08T22:48:13.860697",
+    "intensity_mmhr": 1.78,
+    "accumulated_mm": 1.78,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "e5f50cb6-17c9-4abd-b6a1-4cbd33f558a7",
+    "station_id": "STATION-e5f50cb6",
+    "timestamp": "2026-09-08T21:48:13.860697",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "e5f50cb6-17c9-4abd-b6a1-4cbd33f558a7",
+    "station_id": "STATION-e5f50cb6",
+    "timestamp": "2026-09-08T20:48:13.860697",
+    "intensity_mmhr": 0.3,
+    "accumulated_mm": 0.3,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "e5f50cb6-17c9-4abd-b6a1-4cbd33f558a7",
+    "station_id": "STATION-e5f50cb6",
+    "timestamp": "2026-09-08T19:48:13.860697",
+    "intensity_mmhr": 2.08,
+    "accumulated_mm": 2.08,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "e5f50cb6-17c9-4abd-b6a1-4cbd33f558a7",
+    "station_id": "STATION-e5f50cb6",
+    "timestamp": "2026-09-08T18:48:13.860697",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "e5f50cb6-17c9-4abd-b6a1-4cbd33f558a7",
+    "station_id": "STATION-e5f50cb6",
+    "timestamp": "2026-09-08T17:48:13.860697",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "e5f50cb6-17c9-4abd-b6a1-4cbd33f558a7",
+    "station_id": "STATION-e5f50cb6",
+    "timestamp": "2026-09-08T16:48:13.860697",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "e5f50cb6-17c9-4abd-b6a1-4cbd33f558a7",
+    "station_id": "STATION-e5f50cb6",
+    "timestamp": "2026-09-08T15:48:13.860697",
+    "intensity_mmhr": 6.64,
+    "accumulated_mm": 6.64,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "e5f50cb6-17c9-4abd-b6a1-4cbd33f558a7",
+    "station_id": "STATION-e5f50cb6",
+    "timestamp": "2026-09-08T14:48:13.860697",
+    "intensity_mmhr": 0.55,
+    "accumulated_mm": 0.55,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "e5f50cb6-17c9-4abd-b6a1-4cbd33f558a7",
+    "station_id": "STATION-e5f50cb6",
+    "timestamp": "2026-09-08T13:48:13.860697",
+    "intensity_mmhr": 13.93,
+    "accumulated_mm": 13.93,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "e5f50cb6-17c9-4abd-b6a1-4cbd33f558a7",
+    "station_id": "STATION-e5f50cb6",
+    "timestamp": "2026-09-08T12:48:13.860697",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "54052e2e-d74e-4d16-9a13-226102a36da6",
+    "station_id": "STATION-54052e2e",
+    "timestamp": "2026-09-09T11:48:13.860697",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "54052e2e-d74e-4d16-9a13-226102a36da6",
+    "station_id": "STATION-54052e2e",
+    "timestamp": "2026-09-09T10:48:13.860697",
+    "intensity_mmhr": 1.12,
+    "accumulated_mm": 1.12,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "54052e2e-d74e-4d16-9a13-226102a36da6",
+    "station_id": "STATION-54052e2e",
+    "timestamp": "2026-09-09T09:48:13.860697",
+    "intensity_mmhr": 2.34,
+    "accumulated_mm": 2.34,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "54052e2e-d74e-4d16-9a13-226102a36da6",
+    "station_id": "STATION-54052e2e",
+    "timestamp": "2026-09-09T08:48:13.860697",
+    "intensity_mmhr": 2.0,
+    "accumulated_mm": 2.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "54052e2e-d74e-4d16-9a13-226102a36da6",
+    "station_id": "STATION-54052e2e",
+    "timestamp": "2026-09-09T07:48:13.860697",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "54052e2e-d74e-4d16-9a13-226102a36da6",
+    "station_id": "STATION-54052e2e",
+    "timestamp": "2026-09-09T06:48:13.860697",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "54052e2e-d74e-4d16-9a13-226102a36da6",
+    "station_id": "STATION-54052e2e",
+    "timestamp": "2026-09-09T05:48:13.860697",
+    "intensity_mmhr": 1.0,
+    "accumulated_mm": 1.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "54052e2e-d74e-4d16-9a13-226102a36da6",
+    "station_id": "STATION-54052e2e",
+    "timestamp": "2026-09-09T04:48:13.860697",
+    "intensity_mmhr": 9.98,
+    "accumulated_mm": 9.98,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "54052e2e-d74e-4d16-9a13-226102a36da6",
+    "station_id": "STATION-54052e2e",
+    "timestamp": "2026-09-09T03:48:13.860697",
+    "intensity_mmhr": 13.26,
+    "accumulated_mm": 13.26,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "54052e2e-d74e-4d16-9a13-226102a36da6",
+    "station_id": "STATION-54052e2e",
+    "timestamp": "2026-09-09T02:48:13.860697",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "54052e2e-d74e-4d16-9a13-226102a36da6",
+    "station_id": "STATION-54052e2e",
+    "timestamp": "2026-09-09T01:48:13.860697",
+    "intensity_mmhr": 8.63,
+    "accumulated_mm": 8.63,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "54052e2e-d74e-4d16-9a13-226102a36da6",
+    "station_id": "STATION-54052e2e",
+    "timestamp": "2026-09-09T00:48:13.860697",
+    "intensity_mmhr": 0.18,
+    "accumulated_mm": 0.18,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "54052e2e-d74e-4d16-9a13-226102a36da6",
+    "station_id": "STATION-54052e2e",
+    "timestamp": "2026-09-08T23:48:13.860697",
+    "intensity_mmhr": 0.37,
+    "accumulated_mm": 0.37,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "54052e2e-d74e-4d16-9a13-226102a36da6",
+    "station_id": "STATION-54052e2e",
+    "timestamp": "2026-09-08T22:48:13.860697",
+    "intensity_mmhr": 1.4,
+    "accumulated_mm": 1.4,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "54052e2e-d74e-4d16-9a13-226102a36da6",
+    "station_id": "STATION-54052e2e",
+    "timestamp": "2026-09-08T21:48:13.860697",
+    "intensity_mmhr": 4.41,
+    "accumulated_mm": 4.41,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "54052e2e-d74e-4d16-9a13-226102a36da6",
+    "station_id": "STATION-54052e2e",
+    "timestamp": "2026-09-08T20:48:13.860697",
+    "intensity_mmhr": 1.65,
+    "accumulated_mm": 1.65,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "54052e2e-d74e-4d16-9a13-226102a36da6",
+    "station_id": "STATION-54052e2e",
+    "timestamp": "2026-09-08T19:48:13.860697",
+    "intensity_mmhr": 3.53,
+    "accumulated_mm": 3.53,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "54052e2e-d74e-4d16-9a13-226102a36da6",
+    "station_id": "STATION-54052e2e",
+    "timestamp": "2026-09-08T18:48:13.860697",
+    "intensity_mmhr": 10.5,
+    "accumulated_mm": 10.5,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "54052e2e-d74e-4d16-9a13-226102a36da6",
+    "station_id": "STATION-54052e2e",
+    "timestamp": "2026-09-08T17:48:13.860697",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "54052e2e-d74e-4d16-9a13-226102a36da6",
+    "station_id": "STATION-54052e2e",
+    "timestamp": "2026-09-08T16:48:13.860697",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "54052e2e-d74e-4d16-9a13-226102a36da6",
+    "station_id": "STATION-54052e2e",
+    "timestamp": "2026-09-08T15:48:13.860697",
+    "intensity_mmhr": 12.0,
+    "accumulated_mm": 12.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "54052e2e-d74e-4d16-9a13-226102a36da6",
+    "station_id": "STATION-54052e2e",
+    "timestamp": "2026-09-08T14:48:13.860697",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "54052e2e-d74e-4d16-9a13-226102a36da6",
+    "station_id": "STATION-54052e2e",
+    "timestamp": "2026-09-08T13:48:13.860697",
+    "intensity_mmhr": 8.66,
+    "accumulated_mm": 8.66,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "54052e2e-d74e-4d16-9a13-226102a36da6",
+    "station_id": "STATION-54052e2e",
+    "timestamp": "2026-09-08T12:48:13.860697",
+    "intensity_mmhr": 0.54,
+    "accumulated_mm": 0.54,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "36b5538b-d76b-477d-a43e-757c4c277b7c",
+    "station_id": "STATION-36b5538b",
+    "timestamp": "2026-09-09T11:48:13.860697",
+    "intensity_mmhr": 2.61,
+    "accumulated_mm": 2.61,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "36b5538b-d76b-477d-a43e-757c4c277b7c",
+    "station_id": "STATION-36b5538b",
+    "timestamp": "2026-09-09T10:48:13.860697",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "36b5538b-d76b-477d-a43e-757c4c277b7c",
+    "station_id": "STATION-36b5538b",
+    "timestamp": "2026-09-09T09:48:13.860697",
+    "intensity_mmhr": 0.0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "36b5538b-d76b-477d-a43e-757c4c277b7c",
+    "station_id": "STATION-36b5538b",
+    "timestamp": "2026-09-09T08:48:13.860697",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "36b5538b-d76b-477d-a43e-757c4c277b7c",
+    "station_id": "STATION-36b5538b",
+    "timestamp": "2026-09-09T07:48:13.860697",
+    "intensity_mmhr": 1.2,
+    "accumulated_mm": 1.2,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "36b5538b-d76b-477d-a43e-757c4c277b7c",
+    "station_id": "STATION-36b5538b",
+    "timestamp": "2026-09-09T06:48:13.860697",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "36b5538b-d76b-477d-a43e-757c4c277b7c",
+    "station_id": "STATION-36b5538b",
+    "timestamp": "2026-09-09T05:48:13.860697",
+    "intensity_mmhr": 7.55,
+    "accumulated_mm": 7.55,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "36b5538b-d76b-477d-a43e-757c4c277b7c",
+    "station_id": "STATION-36b5538b",
+    "timestamp": "2026-09-09T04:48:13.860697",
+    "intensity_mmhr": 0.52,
+    "accumulated_mm": 0.52,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "36b5538b-d76b-477d-a43e-757c4c277b7c",
+    "station_id": "STATION-36b5538b",
+    "timestamp": "2026-09-09T03:48:13.860697",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "36b5538b-d76b-477d-a43e-757c4c277b7c",
+    "station_id": "STATION-36b5538b",
+    "timestamp": "2026-09-09T02:48:13.860697",
+    "intensity_mmhr": 0.52,
+    "accumulated_mm": 0.52,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "36b5538b-d76b-477d-a43e-757c4c277b7c",
+    "station_id": "STATION-36b5538b",
+    "timestamp": "2026-09-09T01:48:13.860697",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "36b5538b-d76b-477d-a43e-757c4c277b7c",
+    "station_id": "STATION-36b5538b",
+    "timestamp": "2026-09-09T00:48:13.860697",
+    "intensity_mmhr": 3.97,
+    "accumulated_mm": 3.97,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "36b5538b-d76b-477d-a43e-757c4c277b7c",
+    "station_id": "STATION-36b5538b",
+    "timestamp": "2026-09-08T23:48:13.860697",
+    "intensity_mmhr": 0.95,
+    "accumulated_mm": 0.95,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "36b5538b-d76b-477d-a43e-757c4c277b7c",
+    "station_id": "STATION-36b5538b",
+    "timestamp": "2026-09-08T22:48:13.860697",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "36b5538b-d76b-477d-a43e-757c4c277b7c",
+    "station_id": "STATION-36b5538b",
+    "timestamp": "2026-09-08T21:48:13.860697",
+    "intensity_mmhr": 0.42,
+    "accumulated_mm": 0.42,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "36b5538b-d76b-477d-a43e-757c4c277b7c",
+    "station_id": "STATION-36b5538b",
+    "timestamp": "2026-09-08T20:48:13.860697",
+    "intensity_mmhr": 6.02,
+    "accumulated_mm": 6.02,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "36b5538b-d76b-477d-a43e-757c4c277b7c",
+    "station_id": "STATION-36b5538b",
+    "timestamp": "2026-09-08T19:48:13.860697",
+    "intensity_mmhr": 2.54,
+    "accumulated_mm": 2.54,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "36b5538b-d76b-477d-a43e-757c4c277b7c",
+    "station_id": "STATION-36b5538b",
+    "timestamp": "2026-09-08T18:48:13.860697",
+    "intensity_mmhr": 3.21,
+    "accumulated_mm": 3.21,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "36b5538b-d76b-477d-a43e-757c4c277b7c",
+    "station_id": "STATION-36b5538b",
+    "timestamp": "2026-09-08T17:48:13.860697",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "36b5538b-d76b-477d-a43e-757c4c277b7c",
+    "station_id": "STATION-36b5538b",
+    "timestamp": "2026-09-08T16:48:13.860697",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "36b5538b-d76b-477d-a43e-757c4c277b7c",
+    "station_id": "STATION-36b5538b",
+    "timestamp": "2026-09-08T15:48:13.860697",
+    "intensity_mmhr": 7.09,
+    "accumulated_mm": 7.09,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "36b5538b-d76b-477d-a43e-757c4c277b7c",
+    "station_id": "STATION-36b5538b",
+    "timestamp": "2026-09-08T14:48:13.860697",
+    "intensity_mmhr": 3.89,
+    "accumulated_mm": 3.89,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "36b5538b-d76b-477d-a43e-757c4c277b7c",
+    "station_id": "STATION-36b5538b",
+    "timestamp": "2026-09-08T13:48:13.860697",
+    "intensity_mmhr": 0.79,
+    "accumulated_mm": 0.79,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "36b5538b-d76b-477d-a43e-757c4c277b7c",
+    "station_id": "STATION-36b5538b",
+    "timestamp": "2026-09-08T12:48:13.860697",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "5ad674d3-2374-4a9c-b3a7-4281138b40f4",
+    "station_id": "STATION-5ad674d3",
+    "timestamp": "2026-09-09T11:48:13.861698",
+    "intensity_mmhr": 1.83,
+    "accumulated_mm": 1.83,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "5ad674d3-2374-4a9c-b3a7-4281138b40f4",
+    "station_id": "STATION-5ad674d3",
+    "timestamp": "2026-09-09T10:48:13.861698",
+    "intensity_mmhr": 23.25,
+    "accumulated_mm": 23.25,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "5ad674d3-2374-4a9c-b3a7-4281138b40f4",
+    "station_id": "STATION-5ad674d3",
+    "timestamp": "2026-09-09T09:48:13.861698",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "5ad674d3-2374-4a9c-b3a7-4281138b40f4",
+    "station_id": "STATION-5ad674d3",
+    "timestamp": "2026-09-09T08:48:13.861698",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "5ad674d3-2374-4a9c-b3a7-4281138b40f4",
+    "station_id": "STATION-5ad674d3",
+    "timestamp": "2026-09-09T07:48:13.861698",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "5ad674d3-2374-4a9c-b3a7-4281138b40f4",
+    "station_id": "STATION-5ad674d3",
+    "timestamp": "2026-09-09T06:48:13.861698",
+    "intensity_mmhr": 4.34,
+    "accumulated_mm": 4.34,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "5ad674d3-2374-4a9c-b3a7-4281138b40f4",
+    "station_id": "STATION-5ad674d3",
+    "timestamp": "2026-09-09T05:48:13.861698",
+    "intensity_mmhr": 10.2,
+    "accumulated_mm": 10.2,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "5ad674d3-2374-4a9c-b3a7-4281138b40f4",
+    "station_id": "STATION-5ad674d3",
+    "timestamp": "2026-09-09T04:48:13.861698",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "5ad674d3-2374-4a9c-b3a7-4281138b40f4",
+    "station_id": "STATION-5ad674d3",
+    "timestamp": "2026-09-09T03:48:13.861698",
+    "intensity_mmhr": 1.48,
+    "accumulated_mm": 1.48,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "5ad674d3-2374-4a9c-b3a7-4281138b40f4",
+    "station_id": "STATION-5ad674d3",
+    "timestamp": "2026-09-09T02:48:13.861698",
+    "intensity_mmhr": 7.74,
+    "accumulated_mm": 7.74,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "5ad674d3-2374-4a9c-b3a7-4281138b40f4",
+    "station_id": "STATION-5ad674d3",
+    "timestamp": "2026-09-09T01:48:13.861698",
+    "intensity_mmhr": 3.24,
+    "accumulated_mm": 3.24,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "5ad674d3-2374-4a9c-b3a7-4281138b40f4",
+    "station_id": "STATION-5ad674d3",
+    "timestamp": "2026-09-09T00:48:13.861698",
+    "intensity_mmhr": 9.19,
+    "accumulated_mm": 9.19,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "5ad674d3-2374-4a9c-b3a7-4281138b40f4",
+    "station_id": "STATION-5ad674d3",
+    "timestamp": "2026-09-08T23:48:13.861698",
+    "intensity_mmhr": 2.52,
+    "accumulated_mm": 2.52,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "5ad674d3-2374-4a9c-b3a7-4281138b40f4",
+    "station_id": "STATION-5ad674d3",
+    "timestamp": "2026-09-08T22:48:13.861698",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "5ad674d3-2374-4a9c-b3a7-4281138b40f4",
+    "station_id": "STATION-5ad674d3",
+    "timestamp": "2026-09-08T21:48:13.861698",
+    "intensity_mmhr": 11.29,
+    "accumulated_mm": 11.29,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "5ad674d3-2374-4a9c-b3a7-4281138b40f4",
+    "station_id": "STATION-5ad674d3",
+    "timestamp": "2026-09-08T20:48:13.861698",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "5ad674d3-2374-4a9c-b3a7-4281138b40f4",
+    "station_id": "STATION-5ad674d3",
+    "timestamp": "2026-09-08T19:48:13.861698",
+    "intensity_mmhr": 4.47,
+    "accumulated_mm": 4.47,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "5ad674d3-2374-4a9c-b3a7-4281138b40f4",
+    "station_id": "STATION-5ad674d3",
+    "timestamp": "2026-09-08T18:48:13.861698",
+    "intensity_mmhr": 4.54,
+    "accumulated_mm": 4.54,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "5ad674d3-2374-4a9c-b3a7-4281138b40f4",
+    "station_id": "STATION-5ad674d3",
+    "timestamp": "2026-09-08T17:48:13.861698",
+    "intensity_mmhr": 2.2,
+    "accumulated_mm": 2.2,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "5ad674d3-2374-4a9c-b3a7-4281138b40f4",
+    "station_id": "STATION-5ad674d3",
+    "timestamp": "2026-09-08T16:48:13.861698",
+    "intensity_mmhr": 5.42,
+    "accumulated_mm": 5.42,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "5ad674d3-2374-4a9c-b3a7-4281138b40f4",
+    "station_id": "STATION-5ad674d3",
+    "timestamp": "2026-09-08T15:48:13.861698",
+    "intensity_mmhr": 12.22,
+    "accumulated_mm": 12.22,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "5ad674d3-2374-4a9c-b3a7-4281138b40f4",
+    "station_id": "STATION-5ad674d3",
+    "timestamp": "2026-09-08T14:48:13.861698",
+    "intensity_mmhr": 1.49,
+    "accumulated_mm": 1.49,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "5ad674d3-2374-4a9c-b3a7-4281138b40f4",
+    "station_id": "STATION-5ad674d3",
+    "timestamp": "2026-09-08T13:48:13.861698",
+    "intensity_mmhr": 2.65,
+    "accumulated_mm": 2.65,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "5ad674d3-2374-4a9c-b3a7-4281138b40f4",
+    "station_id": "STATION-5ad674d3",
+    "timestamp": "2026-09-08T12:48:13.861698",
+    "intensity_mmhr": 9.94,
+    "accumulated_mm": 9.94,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "61661aa1-af5d-4b54-83a5-bca07fc17871",
+    "station_id": "STATION-61661aa1",
+    "timestamp": "2026-09-09T11:48:13.861698",
+    "intensity_mmhr": 0.02,
+    "accumulated_mm": 0.02,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "61661aa1-af5d-4b54-83a5-bca07fc17871",
+    "station_id": "STATION-61661aa1",
+    "timestamp": "2026-09-09T10:48:13.861698",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "61661aa1-af5d-4b54-83a5-bca07fc17871",
+    "station_id": "STATION-61661aa1",
+    "timestamp": "2026-09-09T09:48:13.861698",
+    "intensity_mmhr": 1.48,
+    "accumulated_mm": 1.48,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "61661aa1-af5d-4b54-83a5-bca07fc17871",
+    "station_id": "STATION-61661aa1",
+    "timestamp": "2026-09-09T08:48:13.861698",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "61661aa1-af5d-4b54-83a5-bca07fc17871",
+    "station_id": "STATION-61661aa1",
+    "timestamp": "2026-09-09T07:48:13.861698",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "61661aa1-af5d-4b54-83a5-bca07fc17871",
+    "station_id": "STATION-61661aa1",
+    "timestamp": "2026-09-09T06:48:13.861698",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "61661aa1-af5d-4b54-83a5-bca07fc17871",
+    "station_id": "STATION-61661aa1",
+    "timestamp": "2026-09-09T05:48:13.861698",
+    "intensity_mmhr": 17.19,
+    "accumulated_mm": 17.19,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "61661aa1-af5d-4b54-83a5-bca07fc17871",
+    "station_id": "STATION-61661aa1",
+    "timestamp": "2026-09-09T04:48:13.861698",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "61661aa1-af5d-4b54-83a5-bca07fc17871",
+    "station_id": "STATION-61661aa1",
+    "timestamp": "2026-09-09T03:48:13.861698",
+    "intensity_mmhr": 1.27,
+    "accumulated_mm": 1.27,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "61661aa1-af5d-4b54-83a5-bca07fc17871",
+    "station_id": "STATION-61661aa1",
+    "timestamp": "2026-09-09T02:48:13.861698",
+    "intensity_mmhr": 0.01,
+    "accumulated_mm": 0.01,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "61661aa1-af5d-4b54-83a5-bca07fc17871",
+    "station_id": "STATION-61661aa1",
+    "timestamp": "2026-09-09T01:48:13.861698",
+    "intensity_mmhr": 5.99,
+    "accumulated_mm": 5.99,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "61661aa1-af5d-4b54-83a5-bca07fc17871",
+    "station_id": "STATION-61661aa1",
+    "timestamp": "2026-09-09T00:48:13.861698",
+    "intensity_mmhr": 2.13,
+    "accumulated_mm": 2.13,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "61661aa1-af5d-4b54-83a5-bca07fc17871",
+    "station_id": "STATION-61661aa1",
+    "timestamp": "2026-09-08T23:48:13.861698",
+    "intensity_mmhr": 6.78,
+    "accumulated_mm": 6.78,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "61661aa1-af5d-4b54-83a5-bca07fc17871",
+    "station_id": "STATION-61661aa1",
+    "timestamp": "2026-09-08T22:48:13.861698",
+    "intensity_mmhr": 7.94,
+    "accumulated_mm": 7.94,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "61661aa1-af5d-4b54-83a5-bca07fc17871",
+    "station_id": "STATION-61661aa1",
+    "timestamp": "2026-09-08T21:48:13.861698",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "61661aa1-af5d-4b54-83a5-bca07fc17871",
+    "station_id": "STATION-61661aa1",
+    "timestamp": "2026-09-08T20:48:13.861698",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "61661aa1-af5d-4b54-83a5-bca07fc17871",
+    "station_id": "STATION-61661aa1",
+    "timestamp": "2026-09-08T19:48:13.861698",
+    "intensity_mmhr": 15.03,
+    "accumulated_mm": 15.03,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "61661aa1-af5d-4b54-83a5-bca07fc17871",
+    "station_id": "STATION-61661aa1",
+    "timestamp": "2026-09-08T18:48:13.861698",
+    "intensity_mmhr": 3.91,
+    "accumulated_mm": 3.91,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "61661aa1-af5d-4b54-83a5-bca07fc17871",
+    "station_id": "STATION-61661aa1",
+    "timestamp": "2026-09-08T17:48:13.861698",
+    "intensity_mmhr": 6.24,
+    "accumulated_mm": 6.24,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "61661aa1-af5d-4b54-83a5-bca07fc17871",
+    "station_id": "STATION-61661aa1",
+    "timestamp": "2026-09-08T16:48:13.861698",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "61661aa1-af5d-4b54-83a5-bca07fc17871",
+    "station_id": "STATION-61661aa1",
+    "timestamp": "2026-09-08T15:48:13.861698",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "61661aa1-af5d-4b54-83a5-bca07fc17871",
+    "station_id": "STATION-61661aa1",
+    "timestamp": "2026-09-08T14:48:13.861698",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "61661aa1-af5d-4b54-83a5-bca07fc17871",
+    "station_id": "STATION-61661aa1",
+    "timestamp": "2026-09-08T13:48:13.861698",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "61661aa1-af5d-4b54-83a5-bca07fc17871",
+    "station_id": "STATION-61661aa1",
+    "timestamp": "2026-09-08T12:48:13.861698",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "7cab8ff7-fde9-4f56-bc16-430613d33734",
+    "station_id": "STATION-7cab8ff7",
+    "timestamp": "2026-09-09T11:48:13.861698",
+    "intensity_mmhr": 0.13,
+    "accumulated_mm": 0.13,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "7cab8ff7-fde9-4f56-bc16-430613d33734",
+    "station_id": "STATION-7cab8ff7",
+    "timestamp": "2026-09-09T10:48:13.861698",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "7cab8ff7-fde9-4f56-bc16-430613d33734",
+    "station_id": "STATION-7cab8ff7",
+    "timestamp": "2026-09-09T09:48:13.861698",
+    "intensity_mmhr": 5.07,
+    "accumulated_mm": 5.07,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "7cab8ff7-fde9-4f56-bc16-430613d33734",
+    "station_id": "STATION-7cab8ff7",
+    "timestamp": "2026-09-09T08:48:13.861698",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "7cab8ff7-fde9-4f56-bc16-430613d33734",
+    "station_id": "STATION-7cab8ff7",
+    "timestamp": "2026-09-09T07:48:13.861698",
+    "intensity_mmhr": 0.13,
+    "accumulated_mm": 0.13,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "7cab8ff7-fde9-4f56-bc16-430613d33734",
+    "station_id": "STATION-7cab8ff7",
+    "timestamp": "2026-09-09T06:48:13.861698",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "7cab8ff7-fde9-4f56-bc16-430613d33734",
+    "station_id": "STATION-7cab8ff7",
+    "timestamp": "2026-09-09T05:48:13.861698",
+    "intensity_mmhr": 4.57,
+    "accumulated_mm": 4.57,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "7cab8ff7-fde9-4f56-bc16-430613d33734",
+    "station_id": "STATION-7cab8ff7",
+    "timestamp": "2026-09-09T04:48:13.861698",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "7cab8ff7-fde9-4f56-bc16-430613d33734",
+    "station_id": "STATION-7cab8ff7",
+    "timestamp": "2026-09-09T03:48:13.861698",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "7cab8ff7-fde9-4f56-bc16-430613d33734",
+    "station_id": "STATION-7cab8ff7",
+    "timestamp": "2026-09-09T02:48:13.861698",
+    "intensity_mmhr": 7.0,
+    "accumulated_mm": 7.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "7cab8ff7-fde9-4f56-bc16-430613d33734",
+    "station_id": "STATION-7cab8ff7",
+    "timestamp": "2026-09-09T01:48:13.861698",
+    "intensity_mmhr": 2.12,
+    "accumulated_mm": 2.12,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "7cab8ff7-fde9-4f56-bc16-430613d33734",
+    "station_id": "STATION-7cab8ff7",
+    "timestamp": "2026-09-09T00:48:13.861698",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "7cab8ff7-fde9-4f56-bc16-430613d33734",
+    "station_id": "STATION-7cab8ff7",
+    "timestamp": "2026-09-08T23:48:13.861698",
+    "intensity_mmhr": 3.0,
+    "accumulated_mm": 3.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "7cab8ff7-fde9-4f56-bc16-430613d33734",
+    "station_id": "STATION-7cab8ff7",
+    "timestamp": "2026-09-08T22:48:13.861698",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "7cab8ff7-fde9-4f56-bc16-430613d33734",
+    "station_id": "STATION-7cab8ff7",
+    "timestamp": "2026-09-08T21:48:13.861698",
+    "intensity_mmhr": 5.19,
+    "accumulated_mm": 5.19,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "7cab8ff7-fde9-4f56-bc16-430613d33734",
+    "station_id": "STATION-7cab8ff7",
+    "timestamp": "2026-09-08T20:48:13.861698",
+    "intensity_mmhr": 9.33,
+    "accumulated_mm": 9.33,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "7cab8ff7-fde9-4f56-bc16-430613d33734",
+    "station_id": "STATION-7cab8ff7",
+    "timestamp": "2026-09-08T19:48:13.861698",
+    "intensity_mmhr": 2.96,
+    "accumulated_mm": 2.96,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "7cab8ff7-fde9-4f56-bc16-430613d33734",
+    "station_id": "STATION-7cab8ff7",
+    "timestamp": "2026-09-08T18:48:13.861698",
+    "intensity_mmhr": 4.12,
+    "accumulated_mm": 4.12,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "7cab8ff7-fde9-4f56-bc16-430613d33734",
+    "station_id": "STATION-7cab8ff7",
+    "timestamp": "2026-09-08T17:48:13.861698",
+    "intensity_mmhr": 0.05,
+    "accumulated_mm": 0.05,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "7cab8ff7-fde9-4f56-bc16-430613d33734",
+    "station_id": "STATION-7cab8ff7",
+    "timestamp": "2026-09-08T16:48:13.861698",
+    "intensity_mmhr": 13.73,
+    "accumulated_mm": 13.73,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "7cab8ff7-fde9-4f56-bc16-430613d33734",
+    "station_id": "STATION-7cab8ff7",
+    "timestamp": "2026-09-08T15:48:13.861698",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "7cab8ff7-fde9-4f56-bc16-430613d33734",
+    "station_id": "STATION-7cab8ff7",
+    "timestamp": "2026-09-08T14:48:13.861698",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "7cab8ff7-fde9-4f56-bc16-430613d33734",
+    "station_id": "STATION-7cab8ff7",
+    "timestamp": "2026-09-08T13:48:13.861698",
+    "intensity_mmhr": 15.94,
+    "accumulated_mm": 15.94,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "7cab8ff7-fde9-4f56-bc16-430613d33734",
+    "station_id": "STATION-7cab8ff7",
+    "timestamp": "2026-09-08T12:48:13.861698",
+    "intensity_mmhr": 17.05,
+    "accumulated_mm": 17.05,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "1772bb2f-1a99-47ea-b683-e261f53e39f3",
+    "station_id": "STATION-1772bb2f",
+    "timestamp": "2026-09-09T11:48:13.861698",
+    "intensity_mmhr": 4.61,
+    "accumulated_mm": 4.61,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "1772bb2f-1a99-47ea-b683-e261f53e39f3",
+    "station_id": "STATION-1772bb2f",
+    "timestamp": "2026-09-09T10:48:13.861698",
+    "intensity_mmhr": 5.46,
+    "accumulated_mm": 5.46,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "1772bb2f-1a99-47ea-b683-e261f53e39f3",
+    "station_id": "STATION-1772bb2f",
+    "timestamp": "2026-09-09T09:48:13.861698",
+    "intensity_mmhr": 1.05,
+    "accumulated_mm": 1.05,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "1772bb2f-1a99-47ea-b683-e261f53e39f3",
+    "station_id": "STATION-1772bb2f",
+    "timestamp": "2026-09-09T08:48:13.861698",
+    "intensity_mmhr": 2.09,
+    "accumulated_mm": 2.09,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "1772bb2f-1a99-47ea-b683-e261f53e39f3",
+    "station_id": "STATION-1772bb2f",
+    "timestamp": "2026-09-09T07:48:13.861698",
+    "intensity_mmhr": 5.48,
+    "accumulated_mm": 5.48,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "1772bb2f-1a99-47ea-b683-e261f53e39f3",
+    "station_id": "STATION-1772bb2f",
+    "timestamp": "2026-09-09T06:48:13.861698",
+    "intensity_mmhr": 7.68,
+    "accumulated_mm": 7.68,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "1772bb2f-1a99-47ea-b683-e261f53e39f3",
+    "station_id": "STATION-1772bb2f",
+    "timestamp": "2026-09-09T05:48:13.861698",
+    "intensity_mmhr": 7.63,
+    "accumulated_mm": 7.63,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "1772bb2f-1a99-47ea-b683-e261f53e39f3",
+    "station_id": "STATION-1772bb2f",
+    "timestamp": "2026-09-09T04:48:13.861698",
+    "intensity_mmhr": 3.37,
+    "accumulated_mm": 3.37,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "1772bb2f-1a99-47ea-b683-e261f53e39f3",
+    "station_id": "STATION-1772bb2f",
+    "timestamp": "2026-09-09T03:48:13.861698",
+    "intensity_mmhr": 0.24,
+    "accumulated_mm": 0.24,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "1772bb2f-1a99-47ea-b683-e261f53e39f3",
+    "station_id": "STATION-1772bb2f",
+    "timestamp": "2026-09-09T02:48:13.861698",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "1772bb2f-1a99-47ea-b683-e261f53e39f3",
+    "station_id": "STATION-1772bb2f",
+    "timestamp": "2026-09-09T01:48:13.861698",
+    "intensity_mmhr": 0.08,
+    "accumulated_mm": 0.08,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "1772bb2f-1a99-47ea-b683-e261f53e39f3",
+    "station_id": "STATION-1772bb2f",
+    "timestamp": "2026-09-09T00:48:13.861698",
+    "intensity_mmhr": 4.64,
+    "accumulated_mm": 4.64,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "1772bb2f-1a99-47ea-b683-e261f53e39f3",
+    "station_id": "STATION-1772bb2f",
+    "timestamp": "2026-09-08T23:48:13.861698",
+    "intensity_mmhr": 0.47,
+    "accumulated_mm": 0.47,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "1772bb2f-1a99-47ea-b683-e261f53e39f3",
+    "station_id": "STATION-1772bb2f",
+    "timestamp": "2026-09-08T22:48:13.861698",
+    "intensity_mmhr": 3.19,
+    "accumulated_mm": 3.19,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "1772bb2f-1a99-47ea-b683-e261f53e39f3",
+    "station_id": "STATION-1772bb2f",
+    "timestamp": "2026-09-08T21:48:13.861698",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "1772bb2f-1a99-47ea-b683-e261f53e39f3",
+    "station_id": "STATION-1772bb2f",
+    "timestamp": "2026-09-08T20:48:13.861698",
+    "intensity_mmhr": 0.75,
+    "accumulated_mm": 0.75,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "1772bb2f-1a99-47ea-b683-e261f53e39f3",
+    "station_id": "STATION-1772bb2f",
+    "timestamp": "2026-09-08T19:48:13.861698",
+    "intensity_mmhr": 0.52,
+    "accumulated_mm": 0.52,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "1772bb2f-1a99-47ea-b683-e261f53e39f3",
+    "station_id": "STATION-1772bb2f",
+    "timestamp": "2026-09-08T18:48:13.861698",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "1772bb2f-1a99-47ea-b683-e261f53e39f3",
+    "station_id": "STATION-1772bb2f",
+    "timestamp": "2026-09-08T17:48:13.861698",
+    "intensity_mmhr": 0.88,
+    "accumulated_mm": 0.88,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "1772bb2f-1a99-47ea-b683-e261f53e39f3",
+    "station_id": "STATION-1772bb2f",
+    "timestamp": "2026-09-08T16:48:13.861698",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "1772bb2f-1a99-47ea-b683-e261f53e39f3",
+    "station_id": "STATION-1772bb2f",
+    "timestamp": "2026-09-08T15:48:13.861698",
+    "intensity_mmhr": 2.72,
+    "accumulated_mm": 2.72,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "1772bb2f-1a99-47ea-b683-e261f53e39f3",
+    "station_id": "STATION-1772bb2f",
+    "timestamp": "2026-09-08T14:48:13.861698",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "1772bb2f-1a99-47ea-b683-e261f53e39f3",
+    "station_id": "STATION-1772bb2f",
+    "timestamp": "2026-09-08T13:48:13.861698",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "1772bb2f-1a99-47ea-b683-e261f53e39f3",
+    "station_id": "STATION-1772bb2f",
+    "timestamp": "2026-09-08T12:48:13.861698",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "afff52aa-7f13-4229-9e16-204c2cbef74a",
+    "station_id": "STATION-afff52aa",
+    "timestamp": "2026-09-09T11:48:13.861698",
+    "intensity_mmhr": 24.3,
+    "accumulated_mm": 24.3,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "afff52aa-7f13-4229-9e16-204c2cbef74a",
+    "station_id": "STATION-afff52aa",
+    "timestamp": "2026-09-09T10:48:13.861698",
+    "intensity_mmhr": 10.86,
+    "accumulated_mm": 10.86,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "afff52aa-7f13-4229-9e16-204c2cbef74a",
+    "station_id": "STATION-afff52aa",
+    "timestamp": "2026-09-09T09:48:13.861698",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "afff52aa-7f13-4229-9e16-204c2cbef74a",
+    "station_id": "STATION-afff52aa",
+    "timestamp": "2026-09-09T08:48:13.861698",
+    "intensity_mmhr": 3.67,
+    "accumulated_mm": 3.67,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "afff52aa-7f13-4229-9e16-204c2cbef74a",
+    "station_id": "STATION-afff52aa",
+    "timestamp": "2026-09-09T07:48:13.861698",
+    "intensity_mmhr": 15.19,
+    "accumulated_mm": 15.19,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "afff52aa-7f13-4229-9e16-204c2cbef74a",
+    "station_id": "STATION-afff52aa",
+    "timestamp": "2026-09-09T06:48:13.861698",
+    "intensity_mmhr": 3.5,
+    "accumulated_mm": 3.5,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "afff52aa-7f13-4229-9e16-204c2cbef74a",
+    "station_id": "STATION-afff52aa",
+    "timestamp": "2026-09-09T05:48:13.861698",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "afff52aa-7f13-4229-9e16-204c2cbef74a",
+    "station_id": "STATION-afff52aa",
+    "timestamp": "2026-09-09T04:48:13.861698",
+    "intensity_mmhr": 2.07,
+    "accumulated_mm": 2.07,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "afff52aa-7f13-4229-9e16-204c2cbef74a",
+    "station_id": "STATION-afff52aa",
+    "timestamp": "2026-09-09T03:48:13.861698",
+    "intensity_mmhr": 2.48,
+    "accumulated_mm": 2.48,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "afff52aa-7f13-4229-9e16-204c2cbef74a",
+    "station_id": "STATION-afff52aa",
+    "timestamp": "2026-09-09T02:48:13.861698",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "afff52aa-7f13-4229-9e16-204c2cbef74a",
+    "station_id": "STATION-afff52aa",
+    "timestamp": "2026-09-09T01:48:13.861698",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "afff52aa-7f13-4229-9e16-204c2cbef74a",
+    "station_id": "STATION-afff52aa",
+    "timestamp": "2026-09-09T00:48:13.861698",
+    "intensity_mmhr": 4.46,
+    "accumulated_mm": 4.46,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "afff52aa-7f13-4229-9e16-204c2cbef74a",
+    "station_id": "STATION-afff52aa",
+    "timestamp": "2026-09-08T23:48:13.861698",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "afff52aa-7f13-4229-9e16-204c2cbef74a",
+    "station_id": "STATION-afff52aa",
+    "timestamp": "2026-09-08T22:48:13.861698",
+    "intensity_mmhr": 5.2,
+    "accumulated_mm": 5.2,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "afff52aa-7f13-4229-9e16-204c2cbef74a",
+    "station_id": "STATION-afff52aa",
+    "timestamp": "2026-09-08T21:48:13.861698",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "afff52aa-7f13-4229-9e16-204c2cbef74a",
+    "station_id": "STATION-afff52aa",
+    "timestamp": "2026-09-08T20:48:13.861698",
+    "intensity_mmhr": 1.07,
+    "accumulated_mm": 1.07,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "afff52aa-7f13-4229-9e16-204c2cbef74a",
+    "station_id": "STATION-afff52aa",
+    "timestamp": "2026-09-08T19:48:13.861698",
+    "intensity_mmhr": 6.55,
+    "accumulated_mm": 6.55,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "afff52aa-7f13-4229-9e16-204c2cbef74a",
+    "station_id": "STATION-afff52aa",
+    "timestamp": "2026-09-08T18:48:13.861698",
+    "intensity_mmhr": 4.54,
+    "accumulated_mm": 4.54,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "afff52aa-7f13-4229-9e16-204c2cbef74a",
+    "station_id": "STATION-afff52aa",
+    "timestamp": "2026-09-08T17:48:13.861698",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "afff52aa-7f13-4229-9e16-204c2cbef74a",
+    "station_id": "STATION-afff52aa",
+    "timestamp": "2026-09-08T16:48:13.861698",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "afff52aa-7f13-4229-9e16-204c2cbef74a",
+    "station_id": "STATION-afff52aa",
+    "timestamp": "2026-09-08T15:48:13.861698",
+    "intensity_mmhr": 2.47,
+    "accumulated_mm": 2.47,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "afff52aa-7f13-4229-9e16-204c2cbef74a",
+    "station_id": "STATION-afff52aa",
+    "timestamp": "2026-09-08T14:48:13.861698",
+    "intensity_mmhr": 0.01,
+    "accumulated_mm": 0.01,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "afff52aa-7f13-4229-9e16-204c2cbef74a",
+    "station_id": "STATION-afff52aa",
+    "timestamp": "2026-09-08T13:48:13.861698",
+    "intensity_mmhr": 0.31,
+    "accumulated_mm": 0.31,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "afff52aa-7f13-4229-9e16-204c2cbef74a",
+    "station_id": "STATION-afff52aa",
+    "timestamp": "2026-09-08T12:48:13.861698",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "9f63f9a3-3dd9-4a7b-9cfd-ef9be29c22c9",
+    "station_id": "STATION-9f63f9a3",
+    "timestamp": "2026-09-09T11:48:13.862697",
+    "intensity_mmhr": 0.51,
+    "accumulated_mm": 0.51,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "9f63f9a3-3dd9-4a7b-9cfd-ef9be29c22c9",
+    "station_id": "STATION-9f63f9a3",
+    "timestamp": "2026-09-09T10:48:13.862697",
+    "intensity_mmhr": 0.89,
+    "accumulated_mm": 0.89,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "9f63f9a3-3dd9-4a7b-9cfd-ef9be29c22c9",
+    "station_id": "STATION-9f63f9a3",
+    "timestamp": "2026-09-09T09:48:13.862697",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "9f63f9a3-3dd9-4a7b-9cfd-ef9be29c22c9",
+    "station_id": "STATION-9f63f9a3",
+    "timestamp": "2026-09-09T08:48:13.862697",
+    "intensity_mmhr": 5.74,
+    "accumulated_mm": 5.74,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "9f63f9a3-3dd9-4a7b-9cfd-ef9be29c22c9",
+    "station_id": "STATION-9f63f9a3",
+    "timestamp": "2026-09-09T07:48:13.862697",
+    "intensity_mmhr": 3.87,
+    "accumulated_mm": 3.87,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "9f63f9a3-3dd9-4a7b-9cfd-ef9be29c22c9",
+    "station_id": "STATION-9f63f9a3",
+    "timestamp": "2026-09-09T06:48:13.862697",
+    "intensity_mmhr": 6.67,
+    "accumulated_mm": 6.67,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "9f63f9a3-3dd9-4a7b-9cfd-ef9be29c22c9",
+    "station_id": "STATION-9f63f9a3",
+    "timestamp": "2026-09-09T05:48:13.862697",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "9f63f9a3-3dd9-4a7b-9cfd-ef9be29c22c9",
+    "station_id": "STATION-9f63f9a3",
+    "timestamp": "2026-09-09T04:48:13.862697",
+    "intensity_mmhr": 6.36,
+    "accumulated_mm": 6.36,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "9f63f9a3-3dd9-4a7b-9cfd-ef9be29c22c9",
+    "station_id": "STATION-9f63f9a3",
+    "timestamp": "2026-09-09T03:48:13.862697",
+    "intensity_mmhr": 0.52,
+    "accumulated_mm": 0.52,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "9f63f9a3-3dd9-4a7b-9cfd-ef9be29c22c9",
+    "station_id": "STATION-9f63f9a3",
+    "timestamp": "2026-09-09T02:48:13.862697",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "9f63f9a3-3dd9-4a7b-9cfd-ef9be29c22c9",
+    "station_id": "STATION-9f63f9a3",
+    "timestamp": "2026-09-09T01:48:13.862697",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "9f63f9a3-3dd9-4a7b-9cfd-ef9be29c22c9",
+    "station_id": "STATION-9f63f9a3",
+    "timestamp": "2026-09-09T00:48:13.862697",
+    "intensity_mmhr": 6.24,
+    "accumulated_mm": 6.24,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "9f63f9a3-3dd9-4a7b-9cfd-ef9be29c22c9",
+    "station_id": "STATION-9f63f9a3",
+    "timestamp": "2026-09-08T23:48:13.862697",
+    "intensity_mmhr": 4.81,
+    "accumulated_mm": 4.81,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "9f63f9a3-3dd9-4a7b-9cfd-ef9be29c22c9",
+    "station_id": "STATION-9f63f9a3",
+    "timestamp": "2026-09-08T22:48:13.862697",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "9f63f9a3-3dd9-4a7b-9cfd-ef9be29c22c9",
+    "station_id": "STATION-9f63f9a3",
+    "timestamp": "2026-09-08T21:48:13.862697",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "9f63f9a3-3dd9-4a7b-9cfd-ef9be29c22c9",
+    "station_id": "STATION-9f63f9a3",
+    "timestamp": "2026-09-08T20:48:13.862697",
+    "intensity_mmhr": 0.94,
+    "accumulated_mm": 0.94,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "9f63f9a3-3dd9-4a7b-9cfd-ef9be29c22c9",
+    "station_id": "STATION-9f63f9a3",
+    "timestamp": "2026-09-08T19:48:13.862697",
+    "intensity_mmhr": 3.2,
+    "accumulated_mm": 3.2,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "9f63f9a3-3dd9-4a7b-9cfd-ef9be29c22c9",
+    "station_id": "STATION-9f63f9a3",
+    "timestamp": "2026-09-08T18:48:13.862697",
+    "intensity_mmhr": 8.22,
+    "accumulated_mm": 8.22,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "9f63f9a3-3dd9-4a7b-9cfd-ef9be29c22c9",
+    "station_id": "STATION-9f63f9a3",
+    "timestamp": "2026-09-08T17:48:13.862697",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "9f63f9a3-3dd9-4a7b-9cfd-ef9be29c22c9",
+    "station_id": "STATION-9f63f9a3",
+    "timestamp": "2026-09-08T16:48:13.862697",
+    "intensity_mmhr": 6.08,
+    "accumulated_mm": 6.08,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "9f63f9a3-3dd9-4a7b-9cfd-ef9be29c22c9",
+    "station_id": "STATION-9f63f9a3",
+    "timestamp": "2026-09-08T15:48:13.862697",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "9f63f9a3-3dd9-4a7b-9cfd-ef9be29c22c9",
+    "station_id": "STATION-9f63f9a3",
+    "timestamp": "2026-09-08T14:48:13.862697",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "9f63f9a3-3dd9-4a7b-9cfd-ef9be29c22c9",
+    "station_id": "STATION-9f63f9a3",
+    "timestamp": "2026-09-08T13:48:13.862697",
+    "intensity_mmhr": 1.14,
+    "accumulated_mm": 1.14,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "9f63f9a3-3dd9-4a7b-9cfd-ef9be29c22c9",
+    "station_id": "STATION-9f63f9a3",
+    "timestamp": "2026-09-08T12:48:13.862697",
+    "intensity_mmhr": 11.65,
+    "accumulated_mm": 11.65,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "52d09be7-5c96-42aa-9cf2-f938f3f08ed7",
+    "station_id": "STATION-52d09be7",
+    "timestamp": "2026-09-09T11:48:13.862697",
+    "intensity_mmhr": 0.92,
+    "accumulated_mm": 0.92,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "52d09be7-5c96-42aa-9cf2-f938f3f08ed7",
+    "station_id": "STATION-52d09be7",
+    "timestamp": "2026-09-09T10:48:13.862697",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "52d09be7-5c96-42aa-9cf2-f938f3f08ed7",
+    "station_id": "STATION-52d09be7",
+    "timestamp": "2026-09-09T09:48:13.862697",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "52d09be7-5c96-42aa-9cf2-f938f3f08ed7",
+    "station_id": "STATION-52d09be7",
+    "timestamp": "2026-09-09T08:48:13.862697",
+    "intensity_mmhr": 0.41,
+    "accumulated_mm": 0.41,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "52d09be7-5c96-42aa-9cf2-f938f3f08ed7",
+    "station_id": "STATION-52d09be7",
+    "timestamp": "2026-09-09T07:48:13.862697",
+    "intensity_mmhr": 0.89,
+    "accumulated_mm": 0.89,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "52d09be7-5c96-42aa-9cf2-f938f3f08ed7",
+    "station_id": "STATION-52d09be7",
+    "timestamp": "2026-09-09T06:48:13.862697",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "52d09be7-5c96-42aa-9cf2-f938f3f08ed7",
+    "station_id": "STATION-52d09be7",
+    "timestamp": "2026-09-09T05:48:13.862697",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "52d09be7-5c96-42aa-9cf2-f938f3f08ed7",
+    "station_id": "STATION-52d09be7",
+    "timestamp": "2026-09-09T04:48:13.862697",
+    "intensity_mmhr": 4.36,
+    "accumulated_mm": 4.36,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "52d09be7-5c96-42aa-9cf2-f938f3f08ed7",
+    "station_id": "STATION-52d09be7",
+    "timestamp": "2026-09-09T03:48:13.862697",
+    "intensity_mmhr": 3.3,
+    "accumulated_mm": 3.3,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "52d09be7-5c96-42aa-9cf2-f938f3f08ed7",
+    "station_id": "STATION-52d09be7",
+    "timestamp": "2026-09-09T02:48:13.862697",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "52d09be7-5c96-42aa-9cf2-f938f3f08ed7",
+    "station_id": "STATION-52d09be7",
+    "timestamp": "2026-09-09T01:48:13.862697",
+    "intensity_mmhr": 2.02,
+    "accumulated_mm": 2.02,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "52d09be7-5c96-42aa-9cf2-f938f3f08ed7",
+    "station_id": "STATION-52d09be7",
+    "timestamp": "2026-09-09T00:48:13.862697",
+    "intensity_mmhr": 0.61,
+    "accumulated_mm": 0.61,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "52d09be7-5c96-42aa-9cf2-f938f3f08ed7",
+    "station_id": "STATION-52d09be7",
+    "timestamp": "2026-09-08T23:48:13.862697",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "52d09be7-5c96-42aa-9cf2-f938f3f08ed7",
+    "station_id": "STATION-52d09be7",
+    "timestamp": "2026-09-08T22:48:13.862697",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "52d09be7-5c96-42aa-9cf2-f938f3f08ed7",
+    "station_id": "STATION-52d09be7",
+    "timestamp": "2026-09-08T21:48:13.862697",
+    "intensity_mmhr": 3.37,
+    "accumulated_mm": 3.37,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "52d09be7-5c96-42aa-9cf2-f938f3f08ed7",
+    "station_id": "STATION-52d09be7",
+    "timestamp": "2026-09-08T20:48:13.862697",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "52d09be7-5c96-42aa-9cf2-f938f3f08ed7",
+    "station_id": "STATION-52d09be7",
+    "timestamp": "2026-09-08T19:48:13.862697",
+    "intensity_mmhr": 5.52,
+    "accumulated_mm": 5.52,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "52d09be7-5c96-42aa-9cf2-f938f3f08ed7",
+    "station_id": "STATION-52d09be7",
+    "timestamp": "2026-09-08T18:48:13.862697",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "52d09be7-5c96-42aa-9cf2-f938f3f08ed7",
+    "station_id": "STATION-52d09be7",
+    "timestamp": "2026-09-08T17:48:13.862697",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "52d09be7-5c96-42aa-9cf2-f938f3f08ed7",
+    "station_id": "STATION-52d09be7",
+    "timestamp": "2026-09-08T16:48:13.862697",
+    "intensity_mmhr": 11.68,
+    "accumulated_mm": 11.68,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "52d09be7-5c96-42aa-9cf2-f938f3f08ed7",
+    "station_id": "STATION-52d09be7",
+    "timestamp": "2026-09-08T15:48:13.862697",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "52d09be7-5c96-42aa-9cf2-f938f3f08ed7",
+    "station_id": "STATION-52d09be7",
+    "timestamp": "2026-09-08T14:48:13.862697",
+    "intensity_mmhr": 0.08,
+    "accumulated_mm": 0.08,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "52d09be7-5c96-42aa-9cf2-f938f3f08ed7",
+    "station_id": "STATION-52d09be7",
+    "timestamp": "2026-09-08T13:48:13.862697",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "52d09be7-5c96-42aa-9cf2-f938f3f08ed7",
+    "station_id": "STATION-52d09be7",
+    "timestamp": "2026-09-08T12:48:13.862697",
+    "intensity_mmhr": 0.51,
+    "accumulated_mm": 0.51,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "f9ad5fb4-77bb-4902-8ab7-78575ec1edd3",
+    "station_id": "STATION-f9ad5fb4",
+    "timestamp": "2026-09-09T11:48:13.862697",
+    "intensity_mmhr": 7.29,
+    "accumulated_mm": 7.29,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "f9ad5fb4-77bb-4902-8ab7-78575ec1edd3",
+    "station_id": "STATION-f9ad5fb4",
+    "timestamp": "2026-09-09T10:48:13.862697",
+    "intensity_mmhr": 5.11,
+    "accumulated_mm": 5.11,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "f9ad5fb4-77bb-4902-8ab7-78575ec1edd3",
+    "station_id": "STATION-f9ad5fb4",
+    "timestamp": "2026-09-09T09:48:13.862697",
+    "intensity_mmhr": 0.82,
+    "accumulated_mm": 0.82,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "f9ad5fb4-77bb-4902-8ab7-78575ec1edd3",
+    "station_id": "STATION-f9ad5fb4",
+    "timestamp": "2026-09-09T08:48:13.862697",
+    "intensity_mmhr": 3.27,
+    "accumulated_mm": 3.27,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "f9ad5fb4-77bb-4902-8ab7-78575ec1edd3",
+    "station_id": "STATION-f9ad5fb4",
+    "timestamp": "2026-09-09T07:48:13.862697",
+    "intensity_mmhr": 2.71,
+    "accumulated_mm": 2.71,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "f9ad5fb4-77bb-4902-8ab7-78575ec1edd3",
+    "station_id": "STATION-f9ad5fb4",
+    "timestamp": "2026-09-09T06:48:13.862697",
+    "intensity_mmhr": 17.16,
+    "accumulated_mm": 17.16,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "f9ad5fb4-77bb-4902-8ab7-78575ec1edd3",
+    "station_id": "STATION-f9ad5fb4",
+    "timestamp": "2026-09-09T05:48:13.862697",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "f9ad5fb4-77bb-4902-8ab7-78575ec1edd3",
+    "station_id": "STATION-f9ad5fb4",
+    "timestamp": "2026-09-09T04:48:13.862697",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "f9ad5fb4-77bb-4902-8ab7-78575ec1edd3",
+    "station_id": "STATION-f9ad5fb4",
+    "timestamp": "2026-09-09T03:48:13.862697",
+    "intensity_mmhr": 3.49,
+    "accumulated_mm": 3.49,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "f9ad5fb4-77bb-4902-8ab7-78575ec1edd3",
+    "station_id": "STATION-f9ad5fb4",
+    "timestamp": "2026-09-09T02:48:13.862697",
+    "intensity_mmhr": 3.11,
+    "accumulated_mm": 3.11,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "f9ad5fb4-77bb-4902-8ab7-78575ec1edd3",
+    "station_id": "STATION-f9ad5fb4",
+    "timestamp": "2026-09-09T01:48:13.862697",
+    "intensity_mmhr": 0.58,
+    "accumulated_mm": 0.58,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "f9ad5fb4-77bb-4902-8ab7-78575ec1edd3",
+    "station_id": "STATION-f9ad5fb4",
+    "timestamp": "2026-09-09T00:48:13.862697",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "f9ad5fb4-77bb-4902-8ab7-78575ec1edd3",
+    "station_id": "STATION-f9ad5fb4",
+    "timestamp": "2026-09-08T23:48:13.862697",
+    "intensity_mmhr": 14.03,
+    "accumulated_mm": 14.03,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "f9ad5fb4-77bb-4902-8ab7-78575ec1edd3",
+    "station_id": "STATION-f9ad5fb4",
+    "timestamp": "2026-09-08T22:48:13.862697",
+    "intensity_mmhr": 1.32,
+    "accumulated_mm": 1.32,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "f9ad5fb4-77bb-4902-8ab7-78575ec1edd3",
+    "station_id": "STATION-f9ad5fb4",
+    "timestamp": "2026-09-08T21:48:13.862697",
+    "intensity_mmhr": 3.71,
+    "accumulated_mm": 3.71,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "f9ad5fb4-77bb-4902-8ab7-78575ec1edd3",
+    "station_id": "STATION-f9ad5fb4",
+    "timestamp": "2026-09-08T20:48:13.862697",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "f9ad5fb4-77bb-4902-8ab7-78575ec1edd3",
+    "station_id": "STATION-f9ad5fb4",
+    "timestamp": "2026-09-08T19:48:13.862697",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "f9ad5fb4-77bb-4902-8ab7-78575ec1edd3",
+    "station_id": "STATION-f9ad5fb4",
+    "timestamp": "2026-09-08T18:48:13.862697",
+    "intensity_mmhr": 2.44,
+    "accumulated_mm": 2.44,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "f9ad5fb4-77bb-4902-8ab7-78575ec1edd3",
+    "station_id": "STATION-f9ad5fb4",
+    "timestamp": "2026-09-08T17:48:13.862697",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "f9ad5fb4-77bb-4902-8ab7-78575ec1edd3",
+    "station_id": "STATION-f9ad5fb4",
+    "timestamp": "2026-09-08T16:48:13.862697",
+    "intensity_mmhr": 6.07,
+    "accumulated_mm": 6.07,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "f9ad5fb4-77bb-4902-8ab7-78575ec1edd3",
+    "station_id": "STATION-f9ad5fb4",
+    "timestamp": "2026-09-08T15:48:13.862697",
+    "intensity_mmhr": 0.72,
+    "accumulated_mm": 0.72,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "f9ad5fb4-77bb-4902-8ab7-78575ec1edd3",
+    "station_id": "STATION-f9ad5fb4",
+    "timestamp": "2026-09-08T14:48:13.862697",
+    "intensity_mmhr": 1.4,
+    "accumulated_mm": 1.4,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "f9ad5fb4-77bb-4902-8ab7-78575ec1edd3",
+    "station_id": "STATION-f9ad5fb4",
+    "timestamp": "2026-09-08T13:48:13.862697",
+    "intensity_mmhr": 0.05,
+    "accumulated_mm": 0.05,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "f9ad5fb4-77bb-4902-8ab7-78575ec1edd3",
+    "station_id": "STATION-f9ad5fb4",
+    "timestamp": "2026-09-08T12:48:13.862697",
+    "intensity_mmhr": 4.17,
+    "accumulated_mm": 4.17,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "63993119-65ef-4b11-ab78-5b3d0199b509",
+    "station_id": "STATION-63993119",
+    "timestamp": "2026-09-09T11:48:13.862697",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "63993119-65ef-4b11-ab78-5b3d0199b509",
+    "station_id": "STATION-63993119",
+    "timestamp": "2026-09-09T10:48:13.862697",
+    "intensity_mmhr": 0.62,
+    "accumulated_mm": 0.62,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "63993119-65ef-4b11-ab78-5b3d0199b509",
+    "station_id": "STATION-63993119",
+    "timestamp": "2026-09-09T09:48:13.862697",
+    "intensity_mmhr": 0.57,
+    "accumulated_mm": 0.57,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "63993119-65ef-4b11-ab78-5b3d0199b509",
+    "station_id": "STATION-63993119",
+    "timestamp": "2026-09-09T08:48:13.862697",
+    "intensity_mmhr": 5.97,
+    "accumulated_mm": 5.97,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "63993119-65ef-4b11-ab78-5b3d0199b509",
+    "station_id": "STATION-63993119",
+    "timestamp": "2026-09-09T07:48:13.862697",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "63993119-65ef-4b11-ab78-5b3d0199b509",
+    "station_id": "STATION-63993119",
+    "timestamp": "2026-09-09T06:48:13.862697",
+    "intensity_mmhr": 4.19,
+    "accumulated_mm": 4.19,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "63993119-65ef-4b11-ab78-5b3d0199b509",
+    "station_id": "STATION-63993119",
+    "timestamp": "2026-09-09T05:48:13.862697",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "63993119-65ef-4b11-ab78-5b3d0199b509",
+    "station_id": "STATION-63993119",
+    "timestamp": "2026-09-09T04:48:13.862697",
+    "intensity_mmhr": 4.02,
+    "accumulated_mm": 4.02,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "63993119-65ef-4b11-ab78-5b3d0199b509",
+    "station_id": "STATION-63993119",
+    "timestamp": "2026-09-09T03:48:13.862697",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "63993119-65ef-4b11-ab78-5b3d0199b509",
+    "station_id": "STATION-63993119",
+    "timestamp": "2026-09-09T02:48:13.862697",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "63993119-65ef-4b11-ab78-5b3d0199b509",
+    "station_id": "STATION-63993119",
+    "timestamp": "2026-09-09T01:48:13.862697",
+    "intensity_mmhr": 0.77,
+    "accumulated_mm": 0.77,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "63993119-65ef-4b11-ab78-5b3d0199b509",
+    "station_id": "STATION-63993119",
+    "timestamp": "2026-09-09T00:48:13.862697",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "63993119-65ef-4b11-ab78-5b3d0199b509",
+    "station_id": "STATION-63993119",
+    "timestamp": "2026-09-08T23:48:13.862697",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "63993119-65ef-4b11-ab78-5b3d0199b509",
+    "station_id": "STATION-63993119",
+    "timestamp": "2026-09-08T22:48:13.862697",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "63993119-65ef-4b11-ab78-5b3d0199b509",
+    "station_id": "STATION-63993119",
+    "timestamp": "2026-09-08T21:48:13.862697",
+    "intensity_mmhr": 7.92,
+    "accumulated_mm": 7.92,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "63993119-65ef-4b11-ab78-5b3d0199b509",
+    "station_id": "STATION-63993119",
+    "timestamp": "2026-09-08T20:48:13.862697",
+    "intensity_mmhr": 2.91,
+    "accumulated_mm": 2.91,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "63993119-65ef-4b11-ab78-5b3d0199b509",
+    "station_id": "STATION-63993119",
+    "timestamp": "2026-09-08T19:48:13.862697",
+    "intensity_mmhr": 10.72,
+    "accumulated_mm": 10.72,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "63993119-65ef-4b11-ab78-5b3d0199b509",
+    "station_id": "STATION-63993119",
+    "timestamp": "2026-09-08T18:48:13.862697",
+    "intensity_mmhr": 8.21,
+    "accumulated_mm": 8.21,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "63993119-65ef-4b11-ab78-5b3d0199b509",
+    "station_id": "STATION-63993119",
+    "timestamp": "2026-09-08T17:48:13.862697",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "63993119-65ef-4b11-ab78-5b3d0199b509",
+    "station_id": "STATION-63993119",
+    "timestamp": "2026-09-08T16:48:13.862697",
+    "intensity_mmhr": 1.75,
+    "accumulated_mm": 1.75,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "63993119-65ef-4b11-ab78-5b3d0199b509",
+    "station_id": "STATION-63993119",
+    "timestamp": "2026-09-08T15:48:13.862697",
+    "intensity_mmhr": 1.12,
+    "accumulated_mm": 1.12,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "63993119-65ef-4b11-ab78-5b3d0199b509",
+    "station_id": "STATION-63993119",
+    "timestamp": "2026-09-08T14:48:13.862697",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "63993119-65ef-4b11-ab78-5b3d0199b509",
+    "station_id": "STATION-63993119",
+    "timestamp": "2026-09-08T13:48:13.862697",
+    "intensity_mmhr": 12.11,
+    "accumulated_mm": 12.11,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "63993119-65ef-4b11-ab78-5b3d0199b509",
+    "station_id": "STATION-63993119",
+    "timestamp": "2026-09-08T12:48:13.862697",
+    "intensity_mmhr": 3.73,
+    "accumulated_mm": 3.73,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "797ae4d9-f599-4ba8-bdf4-ee6a9894aef2",
+    "station_id": "STATION-797ae4d9",
+    "timestamp": "2026-09-09T11:48:13.862697",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "797ae4d9-f599-4ba8-bdf4-ee6a9894aef2",
+    "station_id": "STATION-797ae4d9",
+    "timestamp": "2026-09-09T10:48:13.862697",
+    "intensity_mmhr": 0.63,
+    "accumulated_mm": 0.63,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "797ae4d9-f599-4ba8-bdf4-ee6a9894aef2",
+    "station_id": "STATION-797ae4d9",
+    "timestamp": "2026-09-09T09:48:13.862697",
+    "intensity_mmhr": 5.7,
+    "accumulated_mm": 5.7,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "797ae4d9-f599-4ba8-bdf4-ee6a9894aef2",
+    "station_id": "STATION-797ae4d9",
+    "timestamp": "2026-09-09T08:48:13.862697",
+    "intensity_mmhr": 1.24,
+    "accumulated_mm": 1.24,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "797ae4d9-f599-4ba8-bdf4-ee6a9894aef2",
+    "station_id": "STATION-797ae4d9",
+    "timestamp": "2026-09-09T07:48:13.862697",
+    "intensity_mmhr": 10.29,
+    "accumulated_mm": 10.29,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "797ae4d9-f599-4ba8-bdf4-ee6a9894aef2",
+    "station_id": "STATION-797ae4d9",
+    "timestamp": "2026-09-09T06:48:13.862697",
+    "intensity_mmhr": 7.51,
+    "accumulated_mm": 7.51,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "797ae4d9-f599-4ba8-bdf4-ee6a9894aef2",
+    "station_id": "STATION-797ae4d9",
+    "timestamp": "2026-09-09T05:48:13.862697",
+    "intensity_mmhr": 0.24,
+    "accumulated_mm": 0.24,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "797ae4d9-f599-4ba8-bdf4-ee6a9894aef2",
+    "station_id": "STATION-797ae4d9",
+    "timestamp": "2026-09-09T04:48:13.862697",
+    "intensity_mmhr": 5.97,
+    "accumulated_mm": 5.97,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "797ae4d9-f599-4ba8-bdf4-ee6a9894aef2",
+    "station_id": "STATION-797ae4d9",
+    "timestamp": "2026-09-09T03:48:13.862697",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "797ae4d9-f599-4ba8-bdf4-ee6a9894aef2",
+    "station_id": "STATION-797ae4d9",
+    "timestamp": "2026-09-09T02:48:13.862697",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "797ae4d9-f599-4ba8-bdf4-ee6a9894aef2",
+    "station_id": "STATION-797ae4d9",
+    "timestamp": "2026-09-09T01:48:13.862697",
+    "intensity_mmhr": 3.26,
+    "accumulated_mm": 3.26,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "797ae4d9-f599-4ba8-bdf4-ee6a9894aef2",
+    "station_id": "STATION-797ae4d9",
+    "timestamp": "2026-09-09T00:48:13.862697",
+    "intensity_mmhr": 0.98,
+    "accumulated_mm": 0.98,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "797ae4d9-f599-4ba8-bdf4-ee6a9894aef2",
+    "station_id": "STATION-797ae4d9",
+    "timestamp": "2026-09-08T23:48:13.862697",
+    "intensity_mmhr": 15.09,
+    "accumulated_mm": 15.09,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "797ae4d9-f599-4ba8-bdf4-ee6a9894aef2",
+    "station_id": "STATION-797ae4d9",
+    "timestamp": "2026-09-08T22:48:13.862697",
+    "intensity_mmhr": 22.79,
+    "accumulated_mm": 22.79,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "797ae4d9-f599-4ba8-bdf4-ee6a9894aef2",
+    "station_id": "STATION-797ae4d9",
+    "timestamp": "2026-09-08T21:48:13.862697",
+    "intensity_mmhr": 1.95,
+    "accumulated_mm": 1.95,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "797ae4d9-f599-4ba8-bdf4-ee6a9894aef2",
+    "station_id": "STATION-797ae4d9",
+    "timestamp": "2026-09-08T20:48:13.862697",
+    "intensity_mmhr": 6.21,
+    "accumulated_mm": 6.21,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "797ae4d9-f599-4ba8-bdf4-ee6a9894aef2",
+    "station_id": "STATION-797ae4d9",
+    "timestamp": "2026-09-08T19:48:13.862697",
+    "intensity_mmhr": 15.78,
+    "accumulated_mm": 15.78,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "797ae4d9-f599-4ba8-bdf4-ee6a9894aef2",
+    "station_id": "STATION-797ae4d9",
+    "timestamp": "2026-09-08T18:48:13.862697",
+    "intensity_mmhr": 0.02,
+    "accumulated_mm": 0.02,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "797ae4d9-f599-4ba8-bdf4-ee6a9894aef2",
+    "station_id": "STATION-797ae4d9",
+    "timestamp": "2026-09-08T17:48:13.862697",
+    "intensity_mmhr": 1.34,
+    "accumulated_mm": 1.34,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "797ae4d9-f599-4ba8-bdf4-ee6a9894aef2",
+    "station_id": "STATION-797ae4d9",
+    "timestamp": "2026-09-08T16:48:13.862697",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "797ae4d9-f599-4ba8-bdf4-ee6a9894aef2",
+    "station_id": "STATION-797ae4d9",
+    "timestamp": "2026-09-08T15:48:13.862697",
+    "intensity_mmhr": 1.05,
+    "accumulated_mm": 1.05,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "797ae4d9-f599-4ba8-bdf4-ee6a9894aef2",
+    "station_id": "STATION-797ae4d9",
+    "timestamp": "2026-09-08T14:48:13.862697",
+    "intensity_mmhr": 1.84,
+    "accumulated_mm": 1.84,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "797ae4d9-f599-4ba8-bdf4-ee6a9894aef2",
+    "station_id": "STATION-797ae4d9",
+    "timestamp": "2026-09-08T13:48:13.862697",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "797ae4d9-f599-4ba8-bdf4-ee6a9894aef2",
+    "station_id": "STATION-797ae4d9",
+    "timestamp": "2026-09-08T12:48:13.862697",
+    "intensity_mmhr": 2.62,
+    "accumulated_mm": 2.62,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "fdfc3c7d-a429-4dbe-a5a9-9c2c0b0039bd",
+    "station_id": "STATION-fdfc3c7d",
+    "timestamp": "2026-09-09T11:48:13.863696",
+    "intensity_mmhr": 7.39,
+    "accumulated_mm": 7.39,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "fdfc3c7d-a429-4dbe-a5a9-9c2c0b0039bd",
+    "station_id": "STATION-fdfc3c7d",
+    "timestamp": "2026-09-09T10:48:13.863696",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "fdfc3c7d-a429-4dbe-a5a9-9c2c0b0039bd",
+    "station_id": "STATION-fdfc3c7d",
+    "timestamp": "2026-09-09T09:48:13.863696",
+    "intensity_mmhr": 8.82,
+    "accumulated_mm": 8.82,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "fdfc3c7d-a429-4dbe-a5a9-9c2c0b0039bd",
+    "station_id": "STATION-fdfc3c7d",
+    "timestamp": "2026-09-09T08:48:13.863696",
+    "intensity_mmhr": 10.71,
+    "accumulated_mm": 10.71,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "fdfc3c7d-a429-4dbe-a5a9-9c2c0b0039bd",
+    "station_id": "STATION-fdfc3c7d",
+    "timestamp": "2026-09-09T07:48:13.863696",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "fdfc3c7d-a429-4dbe-a5a9-9c2c0b0039bd",
+    "station_id": "STATION-fdfc3c7d",
+    "timestamp": "2026-09-09T06:48:13.863696",
+    "intensity_mmhr": 1.81,
+    "accumulated_mm": 1.81,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "fdfc3c7d-a429-4dbe-a5a9-9c2c0b0039bd",
+    "station_id": "STATION-fdfc3c7d",
+    "timestamp": "2026-09-09T05:48:13.863696",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "fdfc3c7d-a429-4dbe-a5a9-9c2c0b0039bd",
+    "station_id": "STATION-fdfc3c7d",
+    "timestamp": "2026-09-09T04:48:13.863696",
+    "intensity_mmhr": 9.99,
+    "accumulated_mm": 9.99,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "fdfc3c7d-a429-4dbe-a5a9-9c2c0b0039bd",
+    "station_id": "STATION-fdfc3c7d",
+    "timestamp": "2026-09-09T03:48:13.863696",
+    "intensity_mmhr": 1.77,
+    "accumulated_mm": 1.77,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "fdfc3c7d-a429-4dbe-a5a9-9c2c0b0039bd",
+    "station_id": "STATION-fdfc3c7d",
+    "timestamp": "2026-09-09T02:48:13.863696",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "fdfc3c7d-a429-4dbe-a5a9-9c2c0b0039bd",
+    "station_id": "STATION-fdfc3c7d",
+    "timestamp": "2026-09-09T01:48:13.863696",
+    "intensity_mmhr": 12.1,
+    "accumulated_mm": 12.1,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "fdfc3c7d-a429-4dbe-a5a9-9c2c0b0039bd",
+    "station_id": "STATION-fdfc3c7d",
+    "timestamp": "2026-09-09T00:48:13.863696",
+    "intensity_mmhr": 2.94,
+    "accumulated_mm": 2.94,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "fdfc3c7d-a429-4dbe-a5a9-9c2c0b0039bd",
+    "station_id": "STATION-fdfc3c7d",
+    "timestamp": "2026-09-08T23:48:13.863696",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "fdfc3c7d-a429-4dbe-a5a9-9c2c0b0039bd",
+    "station_id": "STATION-fdfc3c7d",
+    "timestamp": "2026-09-08T22:48:13.863696",
+    "intensity_mmhr": 0.6,
+    "accumulated_mm": 0.6,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "fdfc3c7d-a429-4dbe-a5a9-9c2c0b0039bd",
+    "station_id": "STATION-fdfc3c7d",
+    "timestamp": "2026-09-08T21:48:13.863696",
+    "intensity_mmhr": 1.27,
+    "accumulated_mm": 1.27,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "fdfc3c7d-a429-4dbe-a5a9-9c2c0b0039bd",
+    "station_id": "STATION-fdfc3c7d",
+    "timestamp": "2026-09-08T20:48:13.863696",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "fdfc3c7d-a429-4dbe-a5a9-9c2c0b0039bd",
+    "station_id": "STATION-fdfc3c7d",
+    "timestamp": "2026-09-08T19:48:13.863696",
+    "intensity_mmhr": 0.55,
+    "accumulated_mm": 0.55,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "fdfc3c7d-a429-4dbe-a5a9-9c2c0b0039bd",
+    "station_id": "STATION-fdfc3c7d",
+    "timestamp": "2026-09-08T18:48:13.863696",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "fdfc3c7d-a429-4dbe-a5a9-9c2c0b0039bd",
+    "station_id": "STATION-fdfc3c7d",
+    "timestamp": "2026-09-08T17:48:13.863696",
+    "intensity_mmhr": 11.35,
+    "accumulated_mm": 11.35,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "fdfc3c7d-a429-4dbe-a5a9-9c2c0b0039bd",
+    "station_id": "STATION-fdfc3c7d",
+    "timestamp": "2026-09-08T16:48:13.863696",
+    "intensity_mmhr": 4.46,
+    "accumulated_mm": 4.46,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "fdfc3c7d-a429-4dbe-a5a9-9c2c0b0039bd",
+    "station_id": "STATION-fdfc3c7d",
+    "timestamp": "2026-09-08T15:48:13.863696",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "fdfc3c7d-a429-4dbe-a5a9-9c2c0b0039bd",
+    "station_id": "STATION-fdfc3c7d",
+    "timestamp": "2026-09-08T14:48:13.863696",
+    "intensity_mmhr": 6.58,
+    "accumulated_mm": 6.58,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "fdfc3c7d-a429-4dbe-a5a9-9c2c0b0039bd",
+    "station_id": "STATION-fdfc3c7d",
+    "timestamp": "2026-09-08T13:48:13.863696",
+    "intensity_mmhr": 6.45,
+    "accumulated_mm": 6.45,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "fdfc3c7d-a429-4dbe-a5a9-9c2c0b0039bd",
+    "station_id": "STATION-fdfc3c7d",
+    "timestamp": "2026-09-08T12:48:13.863696",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "3b0625e4-f699-4cad-946c-7b941ba4df06",
+    "station_id": "STATION-3b0625e4",
+    "timestamp": "2026-09-09T11:48:13.863696",
+    "intensity_mmhr": 3.26,
+    "accumulated_mm": 3.26,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "3b0625e4-f699-4cad-946c-7b941ba4df06",
+    "station_id": "STATION-3b0625e4",
+    "timestamp": "2026-09-09T10:48:13.863696",
+    "intensity_mmhr": 1.52,
+    "accumulated_mm": 1.52,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "3b0625e4-f699-4cad-946c-7b941ba4df06",
+    "station_id": "STATION-3b0625e4",
+    "timestamp": "2026-09-09T09:48:13.863696",
+    "intensity_mmhr": 1.71,
+    "accumulated_mm": 1.71,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "3b0625e4-f699-4cad-946c-7b941ba4df06",
+    "station_id": "STATION-3b0625e4",
+    "timestamp": "2026-09-09T08:48:13.863696",
+    "intensity_mmhr": 13.57,
+    "accumulated_mm": 13.57,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "3b0625e4-f699-4cad-946c-7b941ba4df06",
+    "station_id": "STATION-3b0625e4",
+    "timestamp": "2026-09-09T07:48:13.863696",
+    "intensity_mmhr": 6.75,
+    "accumulated_mm": 6.75,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "3b0625e4-f699-4cad-946c-7b941ba4df06",
+    "station_id": "STATION-3b0625e4",
+    "timestamp": "2026-09-09T06:48:13.863696",
+    "intensity_mmhr": 12.3,
+    "accumulated_mm": 12.3,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "3b0625e4-f699-4cad-946c-7b941ba4df06",
+    "station_id": "STATION-3b0625e4",
+    "timestamp": "2026-09-09T05:48:13.863696",
+    "intensity_mmhr": 13.22,
+    "accumulated_mm": 13.22,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "3b0625e4-f699-4cad-946c-7b941ba4df06",
+    "station_id": "STATION-3b0625e4",
+    "timestamp": "2026-09-09T04:48:13.863696",
+    "intensity_mmhr": 0.86,
+    "accumulated_mm": 0.86,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "3b0625e4-f699-4cad-946c-7b941ba4df06",
+    "station_id": "STATION-3b0625e4",
+    "timestamp": "2026-09-09T03:48:13.863696",
+    "intensity_mmhr": 2.01,
+    "accumulated_mm": 2.01,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "3b0625e4-f699-4cad-946c-7b941ba4df06",
+    "station_id": "STATION-3b0625e4",
+    "timestamp": "2026-09-09T02:48:13.863696",
+    "intensity_mmhr": 2.04,
+    "accumulated_mm": 2.04,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "3b0625e4-f699-4cad-946c-7b941ba4df06",
+    "station_id": "STATION-3b0625e4",
+    "timestamp": "2026-09-09T01:48:13.863696",
+    "intensity_mmhr": 3.79,
+    "accumulated_mm": 3.79,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "3b0625e4-f699-4cad-946c-7b941ba4df06",
+    "station_id": "STATION-3b0625e4",
+    "timestamp": "2026-09-09T00:48:13.863696",
+    "intensity_mmhr": 2.55,
+    "accumulated_mm": 2.55,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "3b0625e4-f699-4cad-946c-7b941ba4df06",
+    "station_id": "STATION-3b0625e4",
+    "timestamp": "2026-09-08T23:48:13.863696",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "3b0625e4-f699-4cad-946c-7b941ba4df06",
+    "station_id": "STATION-3b0625e4",
+    "timestamp": "2026-09-08T22:48:13.863696",
+    "intensity_mmhr": 11.67,
+    "accumulated_mm": 11.67,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "3b0625e4-f699-4cad-946c-7b941ba4df06",
+    "station_id": "STATION-3b0625e4",
+    "timestamp": "2026-09-08T21:48:13.863696",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "3b0625e4-f699-4cad-946c-7b941ba4df06",
+    "station_id": "STATION-3b0625e4",
+    "timestamp": "2026-09-08T20:48:13.863696",
+    "intensity_mmhr": 7.42,
+    "accumulated_mm": 7.42,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "3b0625e4-f699-4cad-946c-7b941ba4df06",
+    "station_id": "STATION-3b0625e4",
+    "timestamp": "2026-09-08T19:48:13.863696",
+    "intensity_mmhr": 3.46,
+    "accumulated_mm": 3.46,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "3b0625e4-f699-4cad-946c-7b941ba4df06",
+    "station_id": "STATION-3b0625e4",
+    "timestamp": "2026-09-08T18:48:13.863696",
+    "intensity_mmhr": 0.7,
+    "accumulated_mm": 0.7,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "3b0625e4-f699-4cad-946c-7b941ba4df06",
+    "station_id": "STATION-3b0625e4",
+    "timestamp": "2026-09-08T17:48:13.863696",
+    "intensity_mmhr": 9.16,
+    "accumulated_mm": 9.16,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "3b0625e4-f699-4cad-946c-7b941ba4df06",
+    "station_id": "STATION-3b0625e4",
+    "timestamp": "2026-09-08T16:48:13.863696",
+    "intensity_mmhr": 5.23,
+    "accumulated_mm": 5.23,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "3b0625e4-f699-4cad-946c-7b941ba4df06",
+    "station_id": "STATION-3b0625e4",
+    "timestamp": "2026-09-08T15:48:13.863696",
+    "intensity_mmhr": 4.67,
+    "accumulated_mm": 4.67,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "3b0625e4-f699-4cad-946c-7b941ba4df06",
+    "station_id": "STATION-3b0625e4",
+    "timestamp": "2026-09-08T14:48:13.863696",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "3b0625e4-f699-4cad-946c-7b941ba4df06",
+    "station_id": "STATION-3b0625e4",
+    "timestamp": "2026-09-08T13:48:13.863696",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "3b0625e4-f699-4cad-946c-7b941ba4df06",
+    "station_id": "STATION-3b0625e4",
+    "timestamp": "2026-09-08T12:48:13.863696",
+    "intensity_mmhr": 0.6,
+    "accumulated_mm": 0.6,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "397e2130-ab48-4f52-b5a3-9e2a10255e95",
+    "station_id": "STATION-397e2130",
+    "timestamp": "2026-09-09T11:48:13.863696",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "397e2130-ab48-4f52-b5a3-9e2a10255e95",
+    "station_id": "STATION-397e2130",
+    "timestamp": "2026-09-09T10:48:13.863696",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "397e2130-ab48-4f52-b5a3-9e2a10255e95",
+    "station_id": "STATION-397e2130",
+    "timestamp": "2026-09-09T09:48:13.863696",
+    "intensity_mmhr": 3.47,
+    "accumulated_mm": 3.47,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "397e2130-ab48-4f52-b5a3-9e2a10255e95",
+    "station_id": "STATION-397e2130",
+    "timestamp": "2026-09-09T08:48:13.863696",
+    "intensity_mmhr": 5.95,
+    "accumulated_mm": 5.95,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "397e2130-ab48-4f52-b5a3-9e2a10255e95",
+    "station_id": "STATION-397e2130",
+    "timestamp": "2026-09-09T07:48:13.863696",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "397e2130-ab48-4f52-b5a3-9e2a10255e95",
+    "station_id": "STATION-397e2130",
+    "timestamp": "2026-09-09T06:48:13.863696",
+    "intensity_mmhr": 8.07,
+    "accumulated_mm": 8.07,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "397e2130-ab48-4f52-b5a3-9e2a10255e95",
+    "station_id": "STATION-397e2130",
+    "timestamp": "2026-09-09T05:48:13.863696",
+    "intensity_mmhr": 3.15,
+    "accumulated_mm": 3.15,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "397e2130-ab48-4f52-b5a3-9e2a10255e95",
+    "station_id": "STATION-397e2130",
+    "timestamp": "2026-09-09T04:48:13.863696",
+    "intensity_mmhr": 2.28,
+    "accumulated_mm": 2.28,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "397e2130-ab48-4f52-b5a3-9e2a10255e95",
+    "station_id": "STATION-397e2130",
+    "timestamp": "2026-09-09T03:48:13.863696",
+    "intensity_mmhr": 7.87,
+    "accumulated_mm": 7.87,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "397e2130-ab48-4f52-b5a3-9e2a10255e95",
+    "station_id": "STATION-397e2130",
+    "timestamp": "2026-09-09T02:48:13.863696",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "397e2130-ab48-4f52-b5a3-9e2a10255e95",
+    "station_id": "STATION-397e2130",
+    "timestamp": "2026-09-09T01:48:13.863696",
+    "intensity_mmhr": 9.05,
+    "accumulated_mm": 9.05,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "397e2130-ab48-4f52-b5a3-9e2a10255e95",
+    "station_id": "STATION-397e2130",
+    "timestamp": "2026-09-09T00:48:13.863696",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "397e2130-ab48-4f52-b5a3-9e2a10255e95",
+    "station_id": "STATION-397e2130",
+    "timestamp": "2026-09-08T23:48:13.863696",
+    "intensity_mmhr": 4.37,
+    "accumulated_mm": 4.37,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "397e2130-ab48-4f52-b5a3-9e2a10255e95",
+    "station_id": "STATION-397e2130",
+    "timestamp": "2026-09-08T22:48:13.863696",
+    "intensity_mmhr": 3.19,
+    "accumulated_mm": 3.19,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "397e2130-ab48-4f52-b5a3-9e2a10255e95",
+    "station_id": "STATION-397e2130",
+    "timestamp": "2026-09-08T21:48:13.863696",
+    "intensity_mmhr": 6.71,
+    "accumulated_mm": 6.71,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "397e2130-ab48-4f52-b5a3-9e2a10255e95",
+    "station_id": "STATION-397e2130",
+    "timestamp": "2026-09-08T20:48:13.863696",
+    "intensity_mmhr": 2.5,
+    "accumulated_mm": 2.5,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "397e2130-ab48-4f52-b5a3-9e2a10255e95",
+    "station_id": "STATION-397e2130",
+    "timestamp": "2026-09-08T19:48:13.863696",
+    "intensity_mmhr": 1.05,
+    "accumulated_mm": 1.05,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "397e2130-ab48-4f52-b5a3-9e2a10255e95",
+    "station_id": "STATION-397e2130",
+    "timestamp": "2026-09-08T18:48:13.863696",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "397e2130-ab48-4f52-b5a3-9e2a10255e95",
+    "station_id": "STATION-397e2130",
+    "timestamp": "2026-09-08T17:48:13.863696",
+    "intensity_mmhr": 1.33,
+    "accumulated_mm": 1.33,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "397e2130-ab48-4f52-b5a3-9e2a10255e95",
+    "station_id": "STATION-397e2130",
+    "timestamp": "2026-09-08T16:48:13.863696",
+    "intensity_mmhr": 15.69,
+    "accumulated_mm": 15.69,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "397e2130-ab48-4f52-b5a3-9e2a10255e95",
+    "station_id": "STATION-397e2130",
+    "timestamp": "2026-09-08T15:48:13.863696",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "397e2130-ab48-4f52-b5a3-9e2a10255e95",
+    "station_id": "STATION-397e2130",
+    "timestamp": "2026-09-08T14:48:13.863696",
+    "intensity_mmhr": 10.51,
+    "accumulated_mm": 10.51,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "397e2130-ab48-4f52-b5a3-9e2a10255e95",
+    "station_id": "STATION-397e2130",
+    "timestamp": "2026-09-08T13:48:13.863696",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "397e2130-ab48-4f52-b5a3-9e2a10255e95",
+    "station_id": "STATION-397e2130",
+    "timestamp": "2026-09-08T12:48:13.863696",
+    "intensity_mmhr": 0.7,
+    "accumulated_mm": 0.7,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "65a64203-3b9c-4f7c-a3b0-c855da76241f",
+    "station_id": "STATION-65a64203",
+    "timestamp": "2026-09-09T11:48:13.863696",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "65a64203-3b9c-4f7c-a3b0-c855da76241f",
+    "station_id": "STATION-65a64203",
+    "timestamp": "2026-09-09T10:48:13.863696",
+    "intensity_mmhr": 2.5,
+    "accumulated_mm": 2.5,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "65a64203-3b9c-4f7c-a3b0-c855da76241f",
+    "station_id": "STATION-65a64203",
+    "timestamp": "2026-09-09T09:48:13.863696",
+    "intensity_mmhr": 7.28,
+    "accumulated_mm": 7.28,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "65a64203-3b9c-4f7c-a3b0-c855da76241f",
+    "station_id": "STATION-65a64203",
+    "timestamp": "2026-09-09T08:48:13.863696",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "65a64203-3b9c-4f7c-a3b0-c855da76241f",
+    "station_id": "STATION-65a64203",
+    "timestamp": "2026-09-09T07:48:13.863696",
+    "intensity_mmhr": 4.14,
+    "accumulated_mm": 4.14,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "65a64203-3b9c-4f7c-a3b0-c855da76241f",
+    "station_id": "STATION-65a64203",
+    "timestamp": "2026-09-09T06:48:13.863696",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "65a64203-3b9c-4f7c-a3b0-c855da76241f",
+    "station_id": "STATION-65a64203",
+    "timestamp": "2026-09-09T05:48:13.863696",
+    "intensity_mmhr": 3.91,
+    "accumulated_mm": 3.91,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "65a64203-3b9c-4f7c-a3b0-c855da76241f",
+    "station_id": "STATION-65a64203",
+    "timestamp": "2026-09-09T04:48:13.863696",
+    "intensity_mmhr": 12.33,
+    "accumulated_mm": 12.33,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "65a64203-3b9c-4f7c-a3b0-c855da76241f",
+    "station_id": "STATION-65a64203",
+    "timestamp": "2026-09-09T03:48:13.863696",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "65a64203-3b9c-4f7c-a3b0-c855da76241f",
+    "station_id": "STATION-65a64203",
+    "timestamp": "2026-09-09T02:48:13.863696",
+    "intensity_mmhr": 7.79,
+    "accumulated_mm": 7.79,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "65a64203-3b9c-4f7c-a3b0-c855da76241f",
+    "station_id": "STATION-65a64203",
+    "timestamp": "2026-09-09T01:48:13.863696",
+    "intensity_mmhr": 12.97,
+    "accumulated_mm": 12.97,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "65a64203-3b9c-4f7c-a3b0-c855da76241f",
+    "station_id": "STATION-65a64203",
+    "timestamp": "2026-09-09T00:48:13.863696",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "65a64203-3b9c-4f7c-a3b0-c855da76241f",
+    "station_id": "STATION-65a64203",
+    "timestamp": "2026-09-08T23:48:13.863696",
+    "intensity_mmhr": 2.35,
+    "accumulated_mm": 2.35,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "65a64203-3b9c-4f7c-a3b0-c855da76241f",
+    "station_id": "STATION-65a64203",
+    "timestamp": "2026-09-08T22:48:13.863696",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "65a64203-3b9c-4f7c-a3b0-c855da76241f",
+    "station_id": "STATION-65a64203",
+    "timestamp": "2026-09-08T21:48:13.863696",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "65a64203-3b9c-4f7c-a3b0-c855da76241f",
+    "station_id": "STATION-65a64203",
+    "timestamp": "2026-09-08T20:48:13.863696",
+    "intensity_mmhr": 10.75,
+    "accumulated_mm": 10.75,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "65a64203-3b9c-4f7c-a3b0-c855da76241f",
+    "station_id": "STATION-65a64203",
+    "timestamp": "2026-09-08T19:48:13.863696",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "65a64203-3b9c-4f7c-a3b0-c855da76241f",
+    "station_id": "STATION-65a64203",
+    "timestamp": "2026-09-08T18:48:13.863696",
+    "intensity_mmhr": 1.75,
+    "accumulated_mm": 1.75,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "65a64203-3b9c-4f7c-a3b0-c855da76241f",
+    "station_id": "STATION-65a64203",
+    "timestamp": "2026-09-08T17:48:13.863696",
+    "intensity_mmhr": 0.99,
+    "accumulated_mm": 0.99,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "65a64203-3b9c-4f7c-a3b0-c855da76241f",
+    "station_id": "STATION-65a64203",
+    "timestamp": "2026-09-08T16:48:13.863696",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "65a64203-3b9c-4f7c-a3b0-c855da76241f",
+    "station_id": "STATION-65a64203",
+    "timestamp": "2026-09-08T15:48:13.863696",
+    "intensity_mmhr": 4.03,
+    "accumulated_mm": 4.03,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "65a64203-3b9c-4f7c-a3b0-c855da76241f",
+    "station_id": "STATION-65a64203",
+    "timestamp": "2026-09-08T14:48:13.863696",
+    "intensity_mmhr": 2.75,
+    "accumulated_mm": 2.75,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "65a64203-3b9c-4f7c-a3b0-c855da76241f",
+    "station_id": "STATION-65a64203",
+    "timestamp": "2026-09-08T13:48:13.863696",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "65a64203-3b9c-4f7c-a3b0-c855da76241f",
+    "station_id": "STATION-65a64203",
+    "timestamp": "2026-09-08T12:48:13.863696",
+    "intensity_mmhr": 1.33,
+    "accumulated_mm": 1.33,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "f28594ab-99b5-44f4-905d-4a2f5ce0f154",
+    "station_id": "STATION-f28594ab",
+    "timestamp": "2026-09-09T11:48:13.863696",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "f28594ab-99b5-44f4-905d-4a2f5ce0f154",
+    "station_id": "STATION-f28594ab",
+    "timestamp": "2026-09-09T10:48:13.863696",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "f28594ab-99b5-44f4-905d-4a2f5ce0f154",
+    "station_id": "STATION-f28594ab",
+    "timestamp": "2026-09-09T09:48:13.863696",
+    "intensity_mmhr": 1.58,
+    "accumulated_mm": 1.58,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "f28594ab-99b5-44f4-905d-4a2f5ce0f154",
+    "station_id": "STATION-f28594ab",
+    "timestamp": "2026-09-09T08:48:13.863696",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "f28594ab-99b5-44f4-905d-4a2f5ce0f154",
+    "station_id": "STATION-f28594ab",
+    "timestamp": "2026-09-09T07:48:13.863696",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "f28594ab-99b5-44f4-905d-4a2f5ce0f154",
+    "station_id": "STATION-f28594ab",
+    "timestamp": "2026-09-09T06:48:13.863696",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "f28594ab-99b5-44f4-905d-4a2f5ce0f154",
+    "station_id": "STATION-f28594ab",
+    "timestamp": "2026-09-09T05:48:13.863696",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "f28594ab-99b5-44f4-905d-4a2f5ce0f154",
+    "station_id": "STATION-f28594ab",
+    "timestamp": "2026-09-09T04:48:13.863696",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "f28594ab-99b5-44f4-905d-4a2f5ce0f154",
+    "station_id": "STATION-f28594ab",
+    "timestamp": "2026-09-09T03:48:13.863696",
+    "intensity_mmhr": 0.4,
+    "accumulated_mm": 0.4,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "f28594ab-99b5-44f4-905d-4a2f5ce0f154",
+    "station_id": "STATION-f28594ab",
+    "timestamp": "2026-09-09T02:48:13.863696",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "f28594ab-99b5-44f4-905d-4a2f5ce0f154",
+    "station_id": "STATION-f28594ab",
+    "timestamp": "2026-09-09T01:48:13.863696",
+    "intensity_mmhr": 7.79,
+    "accumulated_mm": 7.79,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "f28594ab-99b5-44f4-905d-4a2f5ce0f154",
+    "station_id": "STATION-f28594ab",
+    "timestamp": "2026-09-09T00:48:13.863696",
+    "intensity_mmhr": 3.1,
+    "accumulated_mm": 3.1,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "f28594ab-99b5-44f4-905d-4a2f5ce0f154",
+    "station_id": "STATION-f28594ab",
+    "timestamp": "2026-09-08T23:48:13.863696",
+    "intensity_mmhr": 5.26,
+    "accumulated_mm": 5.26,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "f28594ab-99b5-44f4-905d-4a2f5ce0f154",
+    "station_id": "STATION-f28594ab",
+    "timestamp": "2026-09-08T22:48:13.863696",
+    "intensity_mmhr": 9.83,
+    "accumulated_mm": 9.83,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "f28594ab-99b5-44f4-905d-4a2f5ce0f154",
+    "station_id": "STATION-f28594ab",
+    "timestamp": "2026-09-08T21:48:13.863696",
+    "intensity_mmhr": 1.9,
+    "accumulated_mm": 1.9,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "f28594ab-99b5-44f4-905d-4a2f5ce0f154",
+    "station_id": "STATION-f28594ab",
+    "timestamp": "2026-09-08T20:48:13.863696",
+    "intensity_mmhr": 1.07,
+    "accumulated_mm": 1.07,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "f28594ab-99b5-44f4-905d-4a2f5ce0f154",
+    "station_id": "STATION-f28594ab",
+    "timestamp": "2026-09-08T19:48:13.863696",
+    "intensity_mmhr": 0.26,
+    "accumulated_mm": 0.26,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "f28594ab-99b5-44f4-905d-4a2f5ce0f154",
+    "station_id": "STATION-f28594ab",
+    "timestamp": "2026-09-08T18:48:13.863696",
+    "intensity_mmhr": 0.35,
+    "accumulated_mm": 0.35,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "f28594ab-99b5-44f4-905d-4a2f5ce0f154",
+    "station_id": "STATION-f28594ab",
+    "timestamp": "2026-09-08T17:48:13.863696",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "f28594ab-99b5-44f4-905d-4a2f5ce0f154",
+    "station_id": "STATION-f28594ab",
+    "timestamp": "2026-09-08T16:48:13.863696",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "f28594ab-99b5-44f4-905d-4a2f5ce0f154",
+    "station_id": "STATION-f28594ab",
+    "timestamp": "2026-09-08T15:48:13.863696",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "f28594ab-99b5-44f4-905d-4a2f5ce0f154",
+    "station_id": "STATION-f28594ab",
+    "timestamp": "2026-09-08T14:48:13.863696",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "f28594ab-99b5-44f4-905d-4a2f5ce0f154",
+    "station_id": "STATION-f28594ab",
+    "timestamp": "2026-09-08T13:48:13.863696",
+    "intensity_mmhr": 6.25,
+    "accumulated_mm": 6.25,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "f28594ab-99b5-44f4-905d-4a2f5ce0f154",
+    "station_id": "STATION-f28594ab",
+    "timestamp": "2026-09-08T12:48:13.863696",
+    "intensity_mmhr": 4.6,
+    "accumulated_mm": 4.6,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "583525ea-9218-4371-9390-776a196309d0",
+    "station_id": "STATION-583525ea",
+    "timestamp": "2026-09-09T11:48:13.864696",
+    "intensity_mmhr": 0.37,
+    "accumulated_mm": 0.37,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "583525ea-9218-4371-9390-776a196309d0",
+    "station_id": "STATION-583525ea",
+    "timestamp": "2026-09-09T10:48:13.864696",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "583525ea-9218-4371-9390-776a196309d0",
+    "station_id": "STATION-583525ea",
+    "timestamp": "2026-09-09T09:48:13.864696",
+    "intensity_mmhr": 1.93,
+    "accumulated_mm": 1.93,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "583525ea-9218-4371-9390-776a196309d0",
+    "station_id": "STATION-583525ea",
+    "timestamp": "2026-09-09T08:48:13.864696",
+    "intensity_mmhr": 5.91,
+    "accumulated_mm": 5.91,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "583525ea-9218-4371-9390-776a196309d0",
+    "station_id": "STATION-583525ea",
+    "timestamp": "2026-09-09T07:48:13.864696",
+    "intensity_mmhr": 1.23,
+    "accumulated_mm": 1.23,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "583525ea-9218-4371-9390-776a196309d0",
+    "station_id": "STATION-583525ea",
+    "timestamp": "2026-09-09T06:48:13.864696",
+    "intensity_mmhr": 1.54,
+    "accumulated_mm": 1.54,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "583525ea-9218-4371-9390-776a196309d0",
+    "station_id": "STATION-583525ea",
+    "timestamp": "2026-09-09T05:48:13.864696",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "583525ea-9218-4371-9390-776a196309d0",
+    "station_id": "STATION-583525ea",
+    "timestamp": "2026-09-09T04:48:13.864696",
+    "intensity_mmhr": 16.32,
+    "accumulated_mm": 16.32,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "583525ea-9218-4371-9390-776a196309d0",
+    "station_id": "STATION-583525ea",
+    "timestamp": "2026-09-09T03:48:13.864696",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "583525ea-9218-4371-9390-776a196309d0",
+    "station_id": "STATION-583525ea",
+    "timestamp": "2026-09-09T02:48:13.864696",
+    "intensity_mmhr": 2.28,
+    "accumulated_mm": 2.28,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "583525ea-9218-4371-9390-776a196309d0",
+    "station_id": "STATION-583525ea",
+    "timestamp": "2026-09-09T01:48:13.864696",
+    "intensity_mmhr": 3.57,
+    "accumulated_mm": 3.57,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "583525ea-9218-4371-9390-776a196309d0",
+    "station_id": "STATION-583525ea",
+    "timestamp": "2026-09-09T00:48:13.864696",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "583525ea-9218-4371-9390-776a196309d0",
+    "station_id": "STATION-583525ea",
+    "timestamp": "2026-09-08T23:48:13.864696",
+    "intensity_mmhr": 3.65,
+    "accumulated_mm": 3.65,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "583525ea-9218-4371-9390-776a196309d0",
+    "station_id": "STATION-583525ea",
+    "timestamp": "2026-09-08T22:48:13.864696",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "583525ea-9218-4371-9390-776a196309d0",
+    "station_id": "STATION-583525ea",
+    "timestamp": "2026-09-08T21:48:13.864696",
+    "intensity_mmhr": 4.22,
+    "accumulated_mm": 4.22,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "583525ea-9218-4371-9390-776a196309d0",
+    "station_id": "STATION-583525ea",
+    "timestamp": "2026-09-08T20:48:13.864696",
+    "intensity_mmhr": 8.09,
+    "accumulated_mm": 8.09,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "583525ea-9218-4371-9390-776a196309d0",
+    "station_id": "STATION-583525ea",
+    "timestamp": "2026-09-08T19:48:13.864696",
+    "intensity_mmhr": 0.16,
+    "accumulated_mm": 0.16,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "583525ea-9218-4371-9390-776a196309d0",
+    "station_id": "STATION-583525ea",
+    "timestamp": "2026-09-08T18:48:13.864696",
+    "intensity_mmhr": 7.57,
+    "accumulated_mm": 7.57,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "583525ea-9218-4371-9390-776a196309d0",
+    "station_id": "STATION-583525ea",
+    "timestamp": "2026-09-08T17:48:13.864696",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "583525ea-9218-4371-9390-776a196309d0",
+    "station_id": "STATION-583525ea",
+    "timestamp": "2026-09-08T16:48:13.864696",
+    "intensity_mmhr": 2.6,
+    "accumulated_mm": 2.6,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "583525ea-9218-4371-9390-776a196309d0",
+    "station_id": "STATION-583525ea",
+    "timestamp": "2026-09-08T15:48:13.864696",
+    "intensity_mmhr": 5.83,
+    "accumulated_mm": 5.83,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "583525ea-9218-4371-9390-776a196309d0",
+    "station_id": "STATION-583525ea",
+    "timestamp": "2026-09-08T14:48:13.864696",
+    "intensity_mmhr": 5.89,
+    "accumulated_mm": 5.89,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "583525ea-9218-4371-9390-776a196309d0",
+    "station_id": "STATION-583525ea",
+    "timestamp": "2026-09-08T13:48:13.864696",
+    "intensity_mmhr": 5.62,
+    "accumulated_mm": 5.62,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "583525ea-9218-4371-9390-776a196309d0",
+    "station_id": "STATION-583525ea",
+    "timestamp": "2026-09-08T12:48:13.864696",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "ab041003-a7ba-4428-9398-cd049999465f",
+    "station_id": "STATION-ab041003",
+    "timestamp": "2026-09-09T11:48:13.864696",
+    "intensity_mmhr": 1.03,
+    "accumulated_mm": 1.03,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "ab041003-a7ba-4428-9398-cd049999465f",
+    "station_id": "STATION-ab041003",
+    "timestamp": "2026-09-09T10:48:13.864696",
+    "intensity_mmhr": 6.46,
+    "accumulated_mm": 6.46,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "ab041003-a7ba-4428-9398-cd049999465f",
+    "station_id": "STATION-ab041003",
+    "timestamp": "2026-09-09T09:48:13.864696",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "ab041003-a7ba-4428-9398-cd049999465f",
+    "station_id": "STATION-ab041003",
+    "timestamp": "2026-09-09T08:48:13.864696",
+    "intensity_mmhr": 13.26,
+    "accumulated_mm": 13.26,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "ab041003-a7ba-4428-9398-cd049999465f",
+    "station_id": "STATION-ab041003",
+    "timestamp": "2026-09-09T07:48:13.864696",
+    "intensity_mmhr": 0.74,
+    "accumulated_mm": 0.74,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "ab041003-a7ba-4428-9398-cd049999465f",
+    "station_id": "STATION-ab041003",
+    "timestamp": "2026-09-09T06:48:13.864696",
+    "intensity_mmhr": 0.23,
+    "accumulated_mm": 0.23,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "ab041003-a7ba-4428-9398-cd049999465f",
+    "station_id": "STATION-ab041003",
+    "timestamp": "2026-09-09T05:48:13.864696",
+    "intensity_mmhr": 4.36,
+    "accumulated_mm": 4.36,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "ab041003-a7ba-4428-9398-cd049999465f",
+    "station_id": "STATION-ab041003",
+    "timestamp": "2026-09-09T04:48:13.864696",
+    "intensity_mmhr": 5.54,
+    "accumulated_mm": 5.54,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "ab041003-a7ba-4428-9398-cd049999465f",
+    "station_id": "STATION-ab041003",
+    "timestamp": "2026-09-09T03:48:13.864696",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "ab041003-a7ba-4428-9398-cd049999465f",
+    "station_id": "STATION-ab041003",
+    "timestamp": "2026-09-09T02:48:13.864696",
+    "intensity_mmhr": 2.44,
+    "accumulated_mm": 2.44,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "ab041003-a7ba-4428-9398-cd049999465f",
+    "station_id": "STATION-ab041003",
+    "timestamp": "2026-09-09T01:48:13.864696",
+    "intensity_mmhr": 0.16,
+    "accumulated_mm": 0.16,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "ab041003-a7ba-4428-9398-cd049999465f",
+    "station_id": "STATION-ab041003",
+    "timestamp": "2026-09-09T00:48:13.864696",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "ab041003-a7ba-4428-9398-cd049999465f",
+    "station_id": "STATION-ab041003",
+    "timestamp": "2026-09-08T23:48:13.864696",
+    "intensity_mmhr": 0.3,
+    "accumulated_mm": 0.3,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "ab041003-a7ba-4428-9398-cd049999465f",
+    "station_id": "STATION-ab041003",
+    "timestamp": "2026-09-08T22:48:13.864696",
+    "intensity_mmhr": 3.85,
+    "accumulated_mm": 3.85,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "ab041003-a7ba-4428-9398-cd049999465f",
+    "station_id": "STATION-ab041003",
+    "timestamp": "2026-09-08T21:48:13.864696",
+    "intensity_mmhr": 22.41,
+    "accumulated_mm": 22.41,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "ab041003-a7ba-4428-9398-cd049999465f",
+    "station_id": "STATION-ab041003",
+    "timestamp": "2026-09-08T20:48:13.864696",
+    "intensity_mmhr": 11.68,
+    "accumulated_mm": 11.68,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "ab041003-a7ba-4428-9398-cd049999465f",
+    "station_id": "STATION-ab041003",
+    "timestamp": "2026-09-08T19:48:13.864696",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "ab041003-a7ba-4428-9398-cd049999465f",
+    "station_id": "STATION-ab041003",
+    "timestamp": "2026-09-08T18:48:13.864696",
+    "intensity_mmhr": 0.89,
+    "accumulated_mm": 0.89,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "ab041003-a7ba-4428-9398-cd049999465f",
+    "station_id": "STATION-ab041003",
+    "timestamp": "2026-09-08T17:48:13.864696",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "ab041003-a7ba-4428-9398-cd049999465f",
+    "station_id": "STATION-ab041003",
+    "timestamp": "2026-09-08T16:48:13.864696",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "ab041003-a7ba-4428-9398-cd049999465f",
+    "station_id": "STATION-ab041003",
+    "timestamp": "2026-09-08T15:48:13.864696",
+    "intensity_mmhr": 2.41,
+    "accumulated_mm": 2.41,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "ab041003-a7ba-4428-9398-cd049999465f",
+    "station_id": "STATION-ab041003",
+    "timestamp": "2026-09-08T14:48:13.864696",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "ab041003-a7ba-4428-9398-cd049999465f",
+    "station_id": "STATION-ab041003",
+    "timestamp": "2026-09-08T13:48:13.864696",
+    "intensity_mmhr": 4.35,
+    "accumulated_mm": 4.35,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "ab041003-a7ba-4428-9398-cd049999465f",
+    "station_id": "STATION-ab041003",
+    "timestamp": "2026-09-08T12:48:13.864696",
+    "intensity_mmhr": 1.48,
+    "accumulated_mm": 1.48,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "8796c1ad-4ffe-479a-940d-eb16f0b8726f",
+    "station_id": "STATION-8796c1ad",
+    "timestamp": "2026-09-09T11:48:13.864696",
+    "intensity_mmhr": 17.35,
+    "accumulated_mm": 17.35,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "8796c1ad-4ffe-479a-940d-eb16f0b8726f",
+    "station_id": "STATION-8796c1ad",
+    "timestamp": "2026-09-09T10:48:13.864696",
+    "intensity_mmhr": 1.98,
+    "accumulated_mm": 1.98,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "8796c1ad-4ffe-479a-940d-eb16f0b8726f",
+    "station_id": "STATION-8796c1ad",
+    "timestamp": "2026-09-09T09:48:13.864696",
+    "intensity_mmhr": 1.32,
+    "accumulated_mm": 1.32,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "8796c1ad-4ffe-479a-940d-eb16f0b8726f",
+    "station_id": "STATION-8796c1ad",
+    "timestamp": "2026-09-09T08:48:13.864696",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "8796c1ad-4ffe-479a-940d-eb16f0b8726f",
+    "station_id": "STATION-8796c1ad",
+    "timestamp": "2026-09-09T07:48:13.864696",
+    "intensity_mmhr": 2.09,
+    "accumulated_mm": 2.09,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "8796c1ad-4ffe-479a-940d-eb16f0b8726f",
+    "station_id": "STATION-8796c1ad",
+    "timestamp": "2026-09-09T06:48:13.864696",
+    "intensity_mmhr": 5.2,
+    "accumulated_mm": 5.2,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "8796c1ad-4ffe-479a-940d-eb16f0b8726f",
+    "station_id": "STATION-8796c1ad",
+    "timestamp": "2026-09-09T05:48:13.864696",
+    "intensity_mmhr": 6.16,
+    "accumulated_mm": 6.16,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "8796c1ad-4ffe-479a-940d-eb16f0b8726f",
+    "station_id": "STATION-8796c1ad",
+    "timestamp": "2026-09-09T04:48:13.864696",
+    "intensity_mmhr": 4.92,
+    "accumulated_mm": 4.92,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "8796c1ad-4ffe-479a-940d-eb16f0b8726f",
+    "station_id": "STATION-8796c1ad",
+    "timestamp": "2026-09-09T03:48:13.864696",
+    "intensity_mmhr": 9.22,
+    "accumulated_mm": 9.22,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "8796c1ad-4ffe-479a-940d-eb16f0b8726f",
+    "station_id": "STATION-8796c1ad",
+    "timestamp": "2026-09-09T02:48:13.864696",
+    "intensity_mmhr": 9.96,
+    "accumulated_mm": 9.96,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "8796c1ad-4ffe-479a-940d-eb16f0b8726f",
+    "station_id": "STATION-8796c1ad",
+    "timestamp": "2026-09-09T01:48:13.864696",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "8796c1ad-4ffe-479a-940d-eb16f0b8726f",
+    "station_id": "STATION-8796c1ad",
+    "timestamp": "2026-09-09T00:48:13.864696",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "8796c1ad-4ffe-479a-940d-eb16f0b8726f",
+    "station_id": "STATION-8796c1ad",
+    "timestamp": "2026-09-08T23:48:13.864696",
+    "intensity_mmhr": 2.16,
+    "accumulated_mm": 2.16,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "8796c1ad-4ffe-479a-940d-eb16f0b8726f",
+    "station_id": "STATION-8796c1ad",
+    "timestamp": "2026-09-08T22:48:13.864696",
+    "intensity_mmhr": 0.23,
+    "accumulated_mm": 0.23,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "8796c1ad-4ffe-479a-940d-eb16f0b8726f",
+    "station_id": "STATION-8796c1ad",
+    "timestamp": "2026-09-08T21:48:13.864696",
+    "intensity_mmhr": 0.92,
+    "accumulated_mm": 0.92,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "8796c1ad-4ffe-479a-940d-eb16f0b8726f",
+    "station_id": "STATION-8796c1ad",
+    "timestamp": "2026-09-08T20:48:13.864696",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "8796c1ad-4ffe-479a-940d-eb16f0b8726f",
+    "station_id": "STATION-8796c1ad",
+    "timestamp": "2026-09-08T19:48:13.864696",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "8796c1ad-4ffe-479a-940d-eb16f0b8726f",
+    "station_id": "STATION-8796c1ad",
+    "timestamp": "2026-09-08T18:48:13.864696",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "8796c1ad-4ffe-479a-940d-eb16f0b8726f",
+    "station_id": "STATION-8796c1ad",
+    "timestamp": "2026-09-08T17:48:13.864696",
+    "intensity_mmhr": 6.58,
+    "accumulated_mm": 6.58,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "8796c1ad-4ffe-479a-940d-eb16f0b8726f",
+    "station_id": "STATION-8796c1ad",
+    "timestamp": "2026-09-08T16:48:13.864696",
+    "intensity_mmhr": 0.29,
+    "accumulated_mm": 0.29,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "8796c1ad-4ffe-479a-940d-eb16f0b8726f",
+    "station_id": "STATION-8796c1ad",
+    "timestamp": "2026-09-08T15:48:13.864696",
+    "intensity_mmhr": 0.43,
+    "accumulated_mm": 0.43,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "8796c1ad-4ffe-479a-940d-eb16f0b8726f",
+    "station_id": "STATION-8796c1ad",
+    "timestamp": "2026-09-08T14:48:13.864696",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "8796c1ad-4ffe-479a-940d-eb16f0b8726f",
+    "station_id": "STATION-8796c1ad",
+    "timestamp": "2026-09-08T13:48:13.864696",
+    "intensity_mmhr": 8.84,
+    "accumulated_mm": 8.84,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "8796c1ad-4ffe-479a-940d-eb16f0b8726f",
+    "station_id": "STATION-8796c1ad",
+    "timestamp": "2026-09-08T12:48:13.864696",
+    "intensity_mmhr": 21.38,
+    "accumulated_mm": 21.38,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "511fd51c-2f0e-4ac1-88c4-b57502545670",
+    "station_id": "STATION-511fd51c",
+    "timestamp": "2026-09-09T11:48:13.864696",
+    "intensity_mmhr": 3.1,
+    "accumulated_mm": 3.1,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "511fd51c-2f0e-4ac1-88c4-b57502545670",
+    "station_id": "STATION-511fd51c",
+    "timestamp": "2026-09-09T10:48:13.864696",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "511fd51c-2f0e-4ac1-88c4-b57502545670",
+    "station_id": "STATION-511fd51c",
+    "timestamp": "2026-09-09T09:48:13.864696",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "511fd51c-2f0e-4ac1-88c4-b57502545670",
+    "station_id": "STATION-511fd51c",
+    "timestamp": "2026-09-09T08:48:13.864696",
+    "intensity_mmhr": 3.84,
+    "accumulated_mm": 3.84,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "511fd51c-2f0e-4ac1-88c4-b57502545670",
+    "station_id": "STATION-511fd51c",
+    "timestamp": "2026-09-09T07:48:13.864696",
+    "intensity_mmhr": 3.42,
+    "accumulated_mm": 3.42,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "511fd51c-2f0e-4ac1-88c4-b57502545670",
+    "station_id": "STATION-511fd51c",
+    "timestamp": "2026-09-09T06:48:13.864696",
+    "intensity_mmhr": 4.3,
+    "accumulated_mm": 4.3,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "511fd51c-2f0e-4ac1-88c4-b57502545670",
+    "station_id": "STATION-511fd51c",
+    "timestamp": "2026-09-09T05:48:13.864696",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "511fd51c-2f0e-4ac1-88c4-b57502545670",
+    "station_id": "STATION-511fd51c",
+    "timestamp": "2026-09-09T04:48:13.864696",
+    "intensity_mmhr": 1.31,
+    "accumulated_mm": 1.31,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "511fd51c-2f0e-4ac1-88c4-b57502545670",
+    "station_id": "STATION-511fd51c",
+    "timestamp": "2026-09-09T03:48:13.864696",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "511fd51c-2f0e-4ac1-88c4-b57502545670",
+    "station_id": "STATION-511fd51c",
+    "timestamp": "2026-09-09T02:48:13.864696",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "511fd51c-2f0e-4ac1-88c4-b57502545670",
+    "station_id": "STATION-511fd51c",
+    "timestamp": "2026-09-09T01:48:13.864696",
+    "intensity_mmhr": 0.02,
+    "accumulated_mm": 0.02,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "511fd51c-2f0e-4ac1-88c4-b57502545670",
+    "station_id": "STATION-511fd51c",
+    "timestamp": "2026-09-09T00:48:13.864696",
+    "intensity_mmhr": 1.57,
+    "accumulated_mm": 1.57,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "511fd51c-2f0e-4ac1-88c4-b57502545670",
+    "station_id": "STATION-511fd51c",
+    "timestamp": "2026-09-08T23:48:13.864696",
+    "intensity_mmhr": 5.33,
+    "accumulated_mm": 5.33,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "511fd51c-2f0e-4ac1-88c4-b57502545670",
+    "station_id": "STATION-511fd51c",
+    "timestamp": "2026-09-08T22:48:13.864696",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "511fd51c-2f0e-4ac1-88c4-b57502545670",
+    "station_id": "STATION-511fd51c",
+    "timestamp": "2026-09-08T21:48:13.864696",
+    "intensity_mmhr": 4.69,
+    "accumulated_mm": 4.69,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "511fd51c-2f0e-4ac1-88c4-b57502545670",
+    "station_id": "STATION-511fd51c",
+    "timestamp": "2026-09-08T20:48:13.864696",
+    "intensity_mmhr": 11.32,
+    "accumulated_mm": 11.32,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "511fd51c-2f0e-4ac1-88c4-b57502545670",
+    "station_id": "STATION-511fd51c",
+    "timestamp": "2026-09-08T19:48:13.864696",
+    "intensity_mmhr": 3.94,
+    "accumulated_mm": 3.94,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "511fd51c-2f0e-4ac1-88c4-b57502545670",
+    "station_id": "STATION-511fd51c",
+    "timestamp": "2026-09-08T18:48:13.864696",
+    "intensity_mmhr": 12.13,
+    "accumulated_mm": 12.13,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "511fd51c-2f0e-4ac1-88c4-b57502545670",
+    "station_id": "STATION-511fd51c",
+    "timestamp": "2026-09-08T17:48:13.864696",
+    "intensity_mmhr": 9.69,
+    "accumulated_mm": 9.69,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "511fd51c-2f0e-4ac1-88c4-b57502545670",
+    "station_id": "STATION-511fd51c",
+    "timestamp": "2026-09-08T16:48:13.864696",
+    "intensity_mmhr": 3.63,
+    "accumulated_mm": 3.63,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "511fd51c-2f0e-4ac1-88c4-b57502545670",
+    "station_id": "STATION-511fd51c",
+    "timestamp": "2026-09-08T15:48:13.864696",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "511fd51c-2f0e-4ac1-88c4-b57502545670",
+    "station_id": "STATION-511fd51c",
+    "timestamp": "2026-09-08T14:48:13.864696",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "511fd51c-2f0e-4ac1-88c4-b57502545670",
+    "station_id": "STATION-511fd51c",
+    "timestamp": "2026-09-08T13:48:13.864696",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "511fd51c-2f0e-4ac1-88c4-b57502545670",
+    "station_id": "STATION-511fd51c",
+    "timestamp": "2026-09-08T12:48:13.864696",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "12c1b6dd-9257-4d6a-b8c7-e6b885b0a53c",
+    "station_id": "STATION-12c1b6dd",
+    "timestamp": "2026-09-09T11:48:13.864696",
+    "intensity_mmhr": 16.14,
+    "accumulated_mm": 16.14,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "12c1b6dd-9257-4d6a-b8c7-e6b885b0a53c",
+    "station_id": "STATION-12c1b6dd",
+    "timestamp": "2026-09-09T10:48:13.864696",
+    "intensity_mmhr": 14.22,
+    "accumulated_mm": 14.22,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "12c1b6dd-9257-4d6a-b8c7-e6b885b0a53c",
+    "station_id": "STATION-12c1b6dd",
+    "timestamp": "2026-09-09T09:48:13.864696",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "12c1b6dd-9257-4d6a-b8c7-e6b885b0a53c",
+    "station_id": "STATION-12c1b6dd",
+    "timestamp": "2026-09-09T08:48:13.864696",
+    "intensity_mmhr": 4.54,
+    "accumulated_mm": 4.54,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "12c1b6dd-9257-4d6a-b8c7-e6b885b0a53c",
+    "station_id": "STATION-12c1b6dd",
+    "timestamp": "2026-09-09T07:48:13.864696",
+    "intensity_mmhr": 0.33,
+    "accumulated_mm": 0.33,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "12c1b6dd-9257-4d6a-b8c7-e6b885b0a53c",
+    "station_id": "STATION-12c1b6dd",
+    "timestamp": "2026-09-09T06:48:13.864696",
+    "intensity_mmhr": 5.95,
+    "accumulated_mm": 5.95,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "12c1b6dd-9257-4d6a-b8c7-e6b885b0a53c",
+    "station_id": "STATION-12c1b6dd",
+    "timestamp": "2026-09-09T05:48:13.864696",
+    "intensity_mmhr": 6.35,
+    "accumulated_mm": 6.35,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "12c1b6dd-9257-4d6a-b8c7-e6b885b0a53c",
+    "station_id": "STATION-12c1b6dd",
+    "timestamp": "2026-09-09T04:48:13.864696",
+    "intensity_mmhr": 8.33,
+    "accumulated_mm": 8.33,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "12c1b6dd-9257-4d6a-b8c7-e6b885b0a53c",
+    "station_id": "STATION-12c1b6dd",
+    "timestamp": "2026-09-09T03:48:13.864696",
+    "intensity_mmhr": 3.23,
+    "accumulated_mm": 3.23,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "12c1b6dd-9257-4d6a-b8c7-e6b885b0a53c",
+    "station_id": "STATION-12c1b6dd",
+    "timestamp": "2026-09-09T02:48:13.864696",
+    "intensity_mmhr": 2.87,
+    "accumulated_mm": 2.87,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "12c1b6dd-9257-4d6a-b8c7-e6b885b0a53c",
+    "station_id": "STATION-12c1b6dd",
+    "timestamp": "2026-09-09T01:48:13.864696",
+    "intensity_mmhr": 5.96,
+    "accumulated_mm": 5.96,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "12c1b6dd-9257-4d6a-b8c7-e6b885b0a53c",
+    "station_id": "STATION-12c1b6dd",
+    "timestamp": "2026-09-09T00:48:13.864696",
+    "intensity_mmhr": 0.52,
+    "accumulated_mm": 0.52,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "12c1b6dd-9257-4d6a-b8c7-e6b885b0a53c",
+    "station_id": "STATION-12c1b6dd",
+    "timestamp": "2026-09-08T23:48:13.864696",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "12c1b6dd-9257-4d6a-b8c7-e6b885b0a53c",
+    "station_id": "STATION-12c1b6dd",
+    "timestamp": "2026-09-08T22:48:13.864696",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "12c1b6dd-9257-4d6a-b8c7-e6b885b0a53c",
+    "station_id": "STATION-12c1b6dd",
+    "timestamp": "2026-09-08T21:48:13.864696",
+    "intensity_mmhr": 1.3,
+    "accumulated_mm": 1.3,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "12c1b6dd-9257-4d6a-b8c7-e6b885b0a53c",
+    "station_id": "STATION-12c1b6dd",
+    "timestamp": "2026-09-08T20:48:13.864696",
+    "intensity_mmhr": 10.96,
+    "accumulated_mm": 10.96,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "12c1b6dd-9257-4d6a-b8c7-e6b885b0a53c",
+    "station_id": "STATION-12c1b6dd",
+    "timestamp": "2026-09-08T19:48:13.864696",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "12c1b6dd-9257-4d6a-b8c7-e6b885b0a53c",
+    "station_id": "STATION-12c1b6dd",
+    "timestamp": "2026-09-08T18:48:13.864696",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "12c1b6dd-9257-4d6a-b8c7-e6b885b0a53c",
+    "station_id": "STATION-12c1b6dd",
+    "timestamp": "2026-09-08T17:48:13.864696",
+    "intensity_mmhr": 2.32,
+    "accumulated_mm": 2.32,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "12c1b6dd-9257-4d6a-b8c7-e6b885b0a53c",
+    "station_id": "STATION-12c1b6dd",
+    "timestamp": "2026-09-08T16:48:13.864696",
+    "intensity_mmhr": 7.38,
+    "accumulated_mm": 7.38,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "12c1b6dd-9257-4d6a-b8c7-e6b885b0a53c",
+    "station_id": "STATION-12c1b6dd",
+    "timestamp": "2026-09-08T15:48:13.864696",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "12c1b6dd-9257-4d6a-b8c7-e6b885b0a53c",
+    "station_id": "STATION-12c1b6dd",
+    "timestamp": "2026-09-08T14:48:13.864696",
+    "intensity_mmhr": 1.33,
+    "accumulated_mm": 1.33,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "12c1b6dd-9257-4d6a-b8c7-e6b885b0a53c",
+    "station_id": "STATION-12c1b6dd",
+    "timestamp": "2026-09-08T13:48:13.864696",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "12c1b6dd-9257-4d6a-b8c7-e6b885b0a53c",
+    "station_id": "STATION-12c1b6dd",
+    "timestamp": "2026-09-08T12:48:13.864696",
+    "intensity_mmhr": 1.81,
+    "accumulated_mm": 1.81,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "a8be0054-8209-4af3-afb1-08c898f601be",
+    "station_id": "STATION-a8be0054",
+    "timestamp": "2026-09-09T11:48:13.865696",
+    "intensity_mmhr": 4.51,
+    "accumulated_mm": 4.51,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "a8be0054-8209-4af3-afb1-08c898f601be",
+    "station_id": "STATION-a8be0054",
+    "timestamp": "2026-09-09T10:48:13.865696",
+    "intensity_mmhr": 1.98,
+    "accumulated_mm": 1.98,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "a8be0054-8209-4af3-afb1-08c898f601be",
+    "station_id": "STATION-a8be0054",
+    "timestamp": "2026-09-09T09:48:13.865696",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "a8be0054-8209-4af3-afb1-08c898f601be",
+    "station_id": "STATION-a8be0054",
+    "timestamp": "2026-09-09T08:48:13.865696",
+    "intensity_mmhr": 0.99,
+    "accumulated_mm": 0.99,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "a8be0054-8209-4af3-afb1-08c898f601be",
+    "station_id": "STATION-a8be0054",
+    "timestamp": "2026-09-09T07:48:13.865696",
+    "intensity_mmhr": 0.97,
+    "accumulated_mm": 0.97,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "a8be0054-8209-4af3-afb1-08c898f601be",
+    "station_id": "STATION-a8be0054",
+    "timestamp": "2026-09-09T06:48:13.865696",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "a8be0054-8209-4af3-afb1-08c898f601be",
+    "station_id": "STATION-a8be0054",
+    "timestamp": "2026-09-09T05:48:13.865696",
+    "intensity_mmhr": 0.99,
+    "accumulated_mm": 0.99,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "a8be0054-8209-4af3-afb1-08c898f601be",
+    "station_id": "STATION-a8be0054",
+    "timestamp": "2026-09-09T04:48:13.865696",
+    "intensity_mmhr": 8.26,
+    "accumulated_mm": 8.26,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "a8be0054-8209-4af3-afb1-08c898f601be",
+    "station_id": "STATION-a8be0054",
+    "timestamp": "2026-09-09T03:48:13.865696",
+    "intensity_mmhr": 1.01,
+    "accumulated_mm": 1.01,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "a8be0054-8209-4af3-afb1-08c898f601be",
+    "station_id": "STATION-a8be0054",
+    "timestamp": "2026-09-09T02:48:13.865696",
+    "intensity_mmhr": 0.27,
+    "accumulated_mm": 0.27,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "a8be0054-8209-4af3-afb1-08c898f601be",
+    "station_id": "STATION-a8be0054",
+    "timestamp": "2026-09-09T01:48:13.865696",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "a8be0054-8209-4af3-afb1-08c898f601be",
+    "station_id": "STATION-a8be0054",
+    "timestamp": "2026-09-09T00:48:13.865696",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "a8be0054-8209-4af3-afb1-08c898f601be",
+    "station_id": "STATION-a8be0054",
+    "timestamp": "2026-09-08T23:48:13.865696",
+    "intensity_mmhr": 7.09,
+    "accumulated_mm": 7.09,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "a8be0054-8209-4af3-afb1-08c898f601be",
+    "station_id": "STATION-a8be0054",
+    "timestamp": "2026-09-08T22:48:13.865696",
+    "intensity_mmhr": 1.72,
+    "accumulated_mm": 1.72,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "a8be0054-8209-4af3-afb1-08c898f601be",
+    "station_id": "STATION-a8be0054",
+    "timestamp": "2026-09-08T21:48:13.865696",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "a8be0054-8209-4af3-afb1-08c898f601be",
+    "station_id": "STATION-a8be0054",
+    "timestamp": "2026-09-08T20:48:13.865696",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "a8be0054-8209-4af3-afb1-08c898f601be",
+    "station_id": "STATION-a8be0054",
+    "timestamp": "2026-09-08T19:48:13.865696",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "a8be0054-8209-4af3-afb1-08c898f601be",
+    "station_id": "STATION-a8be0054",
+    "timestamp": "2026-09-08T18:48:13.865696",
+    "intensity_mmhr": 16.9,
+    "accumulated_mm": 16.9,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "a8be0054-8209-4af3-afb1-08c898f601be",
+    "station_id": "STATION-a8be0054",
+    "timestamp": "2026-09-08T17:48:13.865696",
+    "intensity_mmhr": 14.15,
+    "accumulated_mm": 14.15,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "a8be0054-8209-4af3-afb1-08c898f601be",
+    "station_id": "STATION-a8be0054",
+    "timestamp": "2026-09-08T16:48:13.865696",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "a8be0054-8209-4af3-afb1-08c898f601be",
+    "station_id": "STATION-a8be0054",
+    "timestamp": "2026-09-08T15:48:13.865696",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "a8be0054-8209-4af3-afb1-08c898f601be",
+    "station_id": "STATION-a8be0054",
+    "timestamp": "2026-09-08T14:48:13.865696",
+    "intensity_mmhr": 4.92,
+    "accumulated_mm": 4.92,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "a8be0054-8209-4af3-afb1-08c898f601be",
+    "station_id": "STATION-a8be0054",
+    "timestamp": "2026-09-08T13:48:13.865696",
+    "intensity_mmhr": 23.0,
+    "accumulated_mm": 23.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "a8be0054-8209-4af3-afb1-08c898f601be",
+    "station_id": "STATION-a8be0054",
+    "timestamp": "2026-09-08T12:48:13.865696",
+    "intensity_mmhr": 3.87,
+    "accumulated_mm": 3.87,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "e2d4e44e-ecd6-47d1-b9ef-d2df9e6b2f9d",
+    "station_id": "STATION-e2d4e44e",
+    "timestamp": "2026-09-09T11:48:13.865696",
+    "intensity_mmhr": 4.47,
+    "accumulated_mm": 4.47,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "e2d4e44e-ecd6-47d1-b9ef-d2df9e6b2f9d",
+    "station_id": "STATION-e2d4e44e",
+    "timestamp": "2026-09-09T10:48:13.865696",
+    "intensity_mmhr": 5.05,
+    "accumulated_mm": 5.05,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "e2d4e44e-ecd6-47d1-b9ef-d2df9e6b2f9d",
+    "station_id": "STATION-e2d4e44e",
+    "timestamp": "2026-09-09T09:48:13.865696",
+    "intensity_mmhr": 2.06,
+    "accumulated_mm": 2.06,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "e2d4e44e-ecd6-47d1-b9ef-d2df9e6b2f9d",
+    "station_id": "STATION-e2d4e44e",
+    "timestamp": "2026-09-09T08:48:13.865696",
+    "intensity_mmhr": 4.16,
+    "accumulated_mm": 4.16,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "e2d4e44e-ecd6-47d1-b9ef-d2df9e6b2f9d",
+    "station_id": "STATION-e2d4e44e",
+    "timestamp": "2026-09-09T07:48:13.865696",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "e2d4e44e-ecd6-47d1-b9ef-d2df9e6b2f9d",
+    "station_id": "STATION-e2d4e44e",
+    "timestamp": "2026-09-09T06:48:13.865696",
+    "intensity_mmhr": 3.23,
+    "accumulated_mm": 3.23,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "e2d4e44e-ecd6-47d1-b9ef-d2df9e6b2f9d",
+    "station_id": "STATION-e2d4e44e",
+    "timestamp": "2026-09-09T05:48:13.865696",
+    "intensity_mmhr": 24.4,
+    "accumulated_mm": 24.4,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "e2d4e44e-ecd6-47d1-b9ef-d2df9e6b2f9d",
+    "station_id": "STATION-e2d4e44e",
+    "timestamp": "2026-09-09T04:48:13.865696",
+    "intensity_mmhr": 2.57,
+    "accumulated_mm": 2.57,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "e2d4e44e-ecd6-47d1-b9ef-d2df9e6b2f9d",
+    "station_id": "STATION-e2d4e44e",
+    "timestamp": "2026-09-09T03:48:13.865696",
+    "intensity_mmhr": 5.03,
+    "accumulated_mm": 5.03,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "e2d4e44e-ecd6-47d1-b9ef-d2df9e6b2f9d",
+    "station_id": "STATION-e2d4e44e",
+    "timestamp": "2026-09-09T02:48:13.865696",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "e2d4e44e-ecd6-47d1-b9ef-d2df9e6b2f9d",
+    "station_id": "STATION-e2d4e44e",
+    "timestamp": "2026-09-09T01:48:13.865696",
+    "intensity_mmhr": 1.54,
+    "accumulated_mm": 1.54,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "e2d4e44e-ecd6-47d1-b9ef-d2df9e6b2f9d",
+    "station_id": "STATION-e2d4e44e",
+    "timestamp": "2026-09-09T00:48:13.865696",
+    "intensity_mmhr": 4.83,
+    "accumulated_mm": 4.83,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "e2d4e44e-ecd6-47d1-b9ef-d2df9e6b2f9d",
+    "station_id": "STATION-e2d4e44e",
+    "timestamp": "2026-09-08T23:48:13.865696",
+    "intensity_mmhr": 14.27,
+    "accumulated_mm": 14.27,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "e2d4e44e-ecd6-47d1-b9ef-d2df9e6b2f9d",
+    "station_id": "STATION-e2d4e44e",
+    "timestamp": "2026-09-08T22:48:13.865696",
+    "intensity_mmhr": 3.84,
+    "accumulated_mm": 3.84,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "e2d4e44e-ecd6-47d1-b9ef-d2df9e6b2f9d",
+    "station_id": "STATION-e2d4e44e",
+    "timestamp": "2026-09-08T21:48:13.865696",
+    "intensity_mmhr": 3.88,
+    "accumulated_mm": 3.88,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "e2d4e44e-ecd6-47d1-b9ef-d2df9e6b2f9d",
+    "station_id": "STATION-e2d4e44e",
+    "timestamp": "2026-09-08T20:48:13.865696",
+    "intensity_mmhr": 2.99,
+    "accumulated_mm": 2.99,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "e2d4e44e-ecd6-47d1-b9ef-d2df9e6b2f9d",
+    "station_id": "STATION-e2d4e44e",
+    "timestamp": "2026-09-08T19:48:13.865696",
+    "intensity_mmhr": 1.76,
+    "accumulated_mm": 1.76,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "e2d4e44e-ecd6-47d1-b9ef-d2df9e6b2f9d",
+    "station_id": "STATION-e2d4e44e",
+    "timestamp": "2026-09-08T18:48:13.865696",
+    "intensity_mmhr": 13.46,
+    "accumulated_mm": 13.46,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "e2d4e44e-ecd6-47d1-b9ef-d2df9e6b2f9d",
+    "station_id": "STATION-e2d4e44e",
+    "timestamp": "2026-09-08T17:48:13.865696",
+    "intensity_mmhr": 2.96,
+    "accumulated_mm": 2.96,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "e2d4e44e-ecd6-47d1-b9ef-d2df9e6b2f9d",
+    "station_id": "STATION-e2d4e44e",
+    "timestamp": "2026-09-08T16:48:13.865696",
+    "intensity_mmhr": 0.98,
+    "accumulated_mm": 0.98,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "e2d4e44e-ecd6-47d1-b9ef-d2df9e6b2f9d",
+    "station_id": "STATION-e2d4e44e",
+    "timestamp": "2026-09-08T15:48:13.865696",
+    "intensity_mmhr": 1.44,
+    "accumulated_mm": 1.44,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "e2d4e44e-ecd6-47d1-b9ef-d2df9e6b2f9d",
+    "station_id": "STATION-e2d4e44e",
+    "timestamp": "2026-09-08T14:48:13.865696",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "e2d4e44e-ecd6-47d1-b9ef-d2df9e6b2f9d",
+    "station_id": "STATION-e2d4e44e",
+    "timestamp": "2026-09-08T13:48:13.865696",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "e2d4e44e-ecd6-47d1-b9ef-d2df9e6b2f9d",
+    "station_id": "STATION-e2d4e44e",
+    "timestamp": "2026-09-08T12:48:13.865696",
+    "intensity_mmhr": 6.91,
+    "accumulated_mm": 6.91,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "dc3743b0-be05-42ae-aa41-bd4c417bcf76",
+    "station_id": "STATION-dc3743b0",
+    "timestamp": "2026-09-09T11:48:13.866701",
+    "intensity_mmhr": 4.89,
+    "accumulated_mm": 4.89,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "dc3743b0-be05-42ae-aa41-bd4c417bcf76",
+    "station_id": "STATION-dc3743b0",
+    "timestamp": "2026-09-09T10:48:13.866701",
+    "intensity_mmhr": 5.47,
+    "accumulated_mm": 5.47,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "dc3743b0-be05-42ae-aa41-bd4c417bcf76",
+    "station_id": "STATION-dc3743b0",
+    "timestamp": "2026-09-09T09:48:13.866701",
+    "intensity_mmhr": 0.05,
+    "accumulated_mm": 0.05,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "dc3743b0-be05-42ae-aa41-bd4c417bcf76",
+    "station_id": "STATION-dc3743b0",
+    "timestamp": "2026-09-09T08:48:13.866701",
+    "intensity_mmhr": 2.56,
+    "accumulated_mm": 2.56,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "dc3743b0-be05-42ae-aa41-bd4c417bcf76",
+    "station_id": "STATION-dc3743b0",
+    "timestamp": "2026-09-09T07:48:13.866701",
+    "intensity_mmhr": 4.96,
+    "accumulated_mm": 4.96,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "dc3743b0-be05-42ae-aa41-bd4c417bcf76",
+    "station_id": "STATION-dc3743b0",
+    "timestamp": "2026-09-09T06:48:13.866701",
+    "intensity_mmhr": 0.71,
+    "accumulated_mm": 0.71,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "dc3743b0-be05-42ae-aa41-bd4c417bcf76",
+    "station_id": "STATION-dc3743b0",
+    "timestamp": "2026-09-09T05:48:13.866701",
+    "intensity_mmhr": 0.28,
+    "accumulated_mm": 0.28,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "dc3743b0-be05-42ae-aa41-bd4c417bcf76",
+    "station_id": "STATION-dc3743b0",
+    "timestamp": "2026-09-09T04:48:13.866701",
+    "intensity_mmhr": 8.96,
+    "accumulated_mm": 8.96,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "dc3743b0-be05-42ae-aa41-bd4c417bcf76",
+    "station_id": "STATION-dc3743b0",
+    "timestamp": "2026-09-09T03:48:13.866701",
+    "intensity_mmhr": 6.26,
+    "accumulated_mm": 6.26,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "dc3743b0-be05-42ae-aa41-bd4c417bcf76",
+    "station_id": "STATION-dc3743b0",
+    "timestamp": "2026-09-09T02:48:13.866701",
+    "intensity_mmhr": 3.9,
+    "accumulated_mm": 3.9,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "dc3743b0-be05-42ae-aa41-bd4c417bcf76",
+    "station_id": "STATION-dc3743b0",
+    "timestamp": "2026-09-09T01:48:13.866701",
+    "intensity_mmhr": 7.93,
+    "accumulated_mm": 7.93,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "dc3743b0-be05-42ae-aa41-bd4c417bcf76",
+    "station_id": "STATION-dc3743b0",
+    "timestamp": "2026-09-09T00:48:13.866701",
+    "intensity_mmhr": 3.93,
+    "accumulated_mm": 3.93,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "dc3743b0-be05-42ae-aa41-bd4c417bcf76",
+    "station_id": "STATION-dc3743b0",
+    "timestamp": "2026-09-08T23:48:13.866701",
+    "intensity_mmhr": 4.98,
+    "accumulated_mm": 4.98,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "dc3743b0-be05-42ae-aa41-bd4c417bcf76",
+    "station_id": "STATION-dc3743b0",
+    "timestamp": "2026-09-08T22:48:13.866701",
+    "intensity_mmhr": 6.35,
+    "accumulated_mm": 6.35,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "dc3743b0-be05-42ae-aa41-bd4c417bcf76",
+    "station_id": "STATION-dc3743b0",
+    "timestamp": "2026-09-08T21:48:13.866701",
+    "intensity_mmhr": 1.34,
+    "accumulated_mm": 1.34,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "dc3743b0-be05-42ae-aa41-bd4c417bcf76",
+    "station_id": "STATION-dc3743b0",
+    "timestamp": "2026-09-08T20:48:13.866701",
+    "intensity_mmhr": 0.08,
+    "accumulated_mm": 0.08,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "dc3743b0-be05-42ae-aa41-bd4c417bcf76",
+    "station_id": "STATION-dc3743b0",
+    "timestamp": "2026-09-08T19:48:13.866701",
+    "intensity_mmhr": 4.88,
+    "accumulated_mm": 4.88,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "dc3743b0-be05-42ae-aa41-bd4c417bcf76",
+    "station_id": "STATION-dc3743b0",
+    "timestamp": "2026-09-08T18:48:13.866701",
+    "intensity_mmhr": 2.55,
+    "accumulated_mm": 2.55,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "dc3743b0-be05-42ae-aa41-bd4c417bcf76",
+    "station_id": "STATION-dc3743b0",
+    "timestamp": "2026-09-08T17:48:13.866701",
+    "intensity_mmhr": 3.77,
+    "accumulated_mm": 3.77,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "dc3743b0-be05-42ae-aa41-bd4c417bcf76",
+    "station_id": "STATION-dc3743b0",
+    "timestamp": "2026-09-08T16:48:13.866701",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "dc3743b0-be05-42ae-aa41-bd4c417bcf76",
+    "station_id": "STATION-dc3743b0",
+    "timestamp": "2026-09-08T15:48:13.866701",
+    "intensity_mmhr": 0.18,
+    "accumulated_mm": 0.18,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "dc3743b0-be05-42ae-aa41-bd4c417bcf76",
+    "station_id": "STATION-dc3743b0",
+    "timestamp": "2026-09-08T14:48:13.866701",
+    "intensity_mmhr": 0,
+    "accumulated_mm": 0.0,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "dc3743b0-be05-42ae-aa41-bd4c417bcf76",
+    "station_id": "STATION-dc3743b0",
+    "timestamp": "2026-09-08T13:48:13.866701",
+    "intensity_mmhr": 0.4,
+    "accumulated_mm": 0.4,
+    "duration_min": 60,
+    "source": "simulated"
+  },
+  {
+    "zone_id": "dc3743b0-be05-42ae-aa41-bd4c417bcf76",
+    "station_id": "STATION-dc3743b0",
+    "timestamp": "2026-09-08T12:48:13.866701",
+    "intensity_mmhr": 5.56,
+    "accumulated_mm": 5.56,
+    "duration_min": 60,
+    "source": "simulated"
+  }
+]

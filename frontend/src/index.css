@@ -1,0 +1,120 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+.app {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.header {
+  background: linear-gradient(135deg, #1a365d 0%, #2c5282 100%);
+  color: white;
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.header h1 {
+  font-size: 1.5rem;
+}
+
+.main-content {
+  flex: 1;
+  display: flex;
+}
+
+.map-container {
+  flex: 1;
+}
+
+.sidebar {
+  width: 350px;
+  background: #f7fafc;
+  padding: 1rem;
+  overflow-y: auto;
+  border-left: 1px solid #e2e8f0;
+}
+
+.panel {
+  background: white;
+  border-radius: 8px;
+  padding: 1rem;
+  margin-bottom: 1rem;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+.panel h3 {
+  margin-bottom: 0.75rem;
+  color: #2d3748;
+}
+
+.zone-item {
+  padding: 0.5rem;
+  border-bottom: 1px solid #e2e8f0;
+  cursor: pointer;
+}
+
+.zone-item:hover {
+  background: #edf2f7;
+}
+
+.zone-name {
+  font-weight: 600;
+}
+
+.zone-coords {
+  font-size: 0.8rem;
+  color: #718096;
+}
+
+.stat-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.5rem;
+}
+
+.stat-item {
+  text-align: center;
+  padding: 0.5rem;
+  background: #edf2f7;
+  border-radius: 4px;
+}
+
+.stat-value {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #2d3748;
+}
+
+.stat-label {
+  font-size: 0.75rem;
+  color: #718096;
+}
+
+.severity-badge {
+  padding: 0.25rem 0.5rem;
+  border-radius: 4px;
+  color: white;
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.severity-low { background: #48bb78; }
+.severity-medium { background: #ecc94b; }
+.severity-high { background: #ed8936; }
+.severity-critical { background: #f56565; }
+
+.loading {
+  text-align: center;
+  padding: 2rem;
+  color: #718096;
+}
