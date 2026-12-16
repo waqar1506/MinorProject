@@ -1,13 +1,15 @@
 import React, { useState, useEffect } from 'react'
-import { MapContainer, TileLayer, CircleMarker, Popup, LayersControl, LayerGroup } from 'react-leaflet'
-import axios from 'axios'
+import { MapContainer, TileLayer, CircleMarker, Popup } from 'react-leaflet'
+import api from '../services/api'
 
 function FloodMap({ zones, predictions, onZoneSelect }) {
   const [drainage, setDrainage] = useState([])
   const [showDrainage, setShowDrainage] = useState(true)
 
   useEffect(() => {
-    axios.get('/api/drainage/').then(res => setDrainage(res.data))
+    api.get('/api/drainage/')
+      .then(res => setDrainage(res.data))
+      .catch(err => console.error('Failed to load drainage:', err))
   }, [])
 
   const getPredictionForZone = (zoneId) => {

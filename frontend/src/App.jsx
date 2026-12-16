@@ -1,13 +1,21 @@
 import React, { useState, useEffect } from 'react'
-import axios from 'axios'
+import { BrowserRouter, Routes, Route, Navigate, Link, useNavigate } from 'react-router-dom'
+import api from './services/api'
+import { AuthProvider, useAuth } from './context/AuthContext'
 import FloodMap from './components/FloodMap'
 import Sidebar from './components/Sidebar'
+import Login from './pages/Login'
+import Register from './pages/Register'
 
-function App() {
+function Dashboard() {
+  const { user, logout } = useAuth()
+  const navigate = useNavigate()
   const [zones, setZones] = useState([])
   const [predictions, setPredictions] = useState([])
   const [selectedZone, setSelectedZone] = useState(null)
   const [loading, setLoading] = useState(true)
+  const [predicting, setPredicting] = useState(false)
+  const [notice, setNotice] = useState('')
 
   useEffect(() => {
     fetchData()
@@ -16,8 +24,8 @@ function App() {
   const fetchData = async () => {
     try {
       const [zonesRes, predRes] = await Promise.all([
-        axios.get('/api/zones/'),
-        axios.get('/api/predictions/')
+        api.get('/api/zones/'),
+        api.get('/api/predictions/')
       ])
       setZones(zonesRes.data)
       setPredictions(predRes.data)
@@ -28,8 +36,24 @@ function App() {
     }
   }
 
-  const handleZoneSelect = (zone) => {
-    setSelectedZone(zone)
+  const handleNewPrediction = async () => {
+    setPredicting(true)
+    setNotice('')
+    try {
+      const res = await api.post('/api/predictions/run')
+      setNotice(`Predicted ${res.data.zones_predicted} zones`)
+      await fetchData()
+    } catch (err) {
+      setNotice(err.response?.data?.detail || 'Prediction failed')
+    } finally {
+      setPredicting(false)
+      setTimeout(() => setNotice(''), 4000)
+    }
+  }
+
+  const handleLogout = () => {
+    logout()
+    navigate('/login')
   }
 
   if (loading) {
@@ -40,23 +64,69 @@ function App() {
     <div className="app">
       <header className="header">
         <h1>Urban Flood Nowcasting System</h1>
-        <span>Delhi/NCR</span>
+        <div className="header-right">
+          {notice && <span className="header-notice">{notice}</span>}
+          <span className="header-user">{user?.username} ({user?.role})</span>
+          <button
+            className="btn-predict"
+            onClick={handleNewPrediction}
+            disabled={predicting}
+          >
+            {predicting ? 'Predicting...' : 'New Prediction'}
+          </button>
+          <button className="btn-logout" onClick={handleLogout}>Logout</button>
+        </div>
       </header>
       <div className="main-content">
         <div className="map-container">
-          <FloodMap 
-            zones={zones} 
+          <FloodMap
+            zones={zones}
             predictions={predictions}
-            onZoneSelect={handleZoneSelect}
+            onZoneSelect={setSelectedZone}
           />
         </div>
-        <Sidebar 
+        <Sidebar
           zones={zones}
           predictions={predictions}
           selectedZone={selectedZone}
         />
       </div>
     </div>
+  )
+}
+
+function ProtectedRoute({ children }) {
+  const { user, loading } = useAuth()
+  if (loading) return <div className="loading">Loading...</div>
+  if (!user) return <Navigate to="/login" replace />
+  return children
+}
+
+function AppRoutes() {
+  return (
+    <Routes>
+      <Route path="/login" element={<Login />} />
+      <Route path="/register" element={<Register />} />
+      <Route
+        path="/"
+        element={
+          <ProtectedRoute>
+            <Dashboard />
+          </ProtectedRoute>
+        }
+      />
+      <Route path="*" element={<Navigate to="/" replace />} />
+    </Routes>
+  )
+}
+
+function App() {
+  return (
+    <AuthProvider>
+      <BrowserRouter>
+        <AppRoutes />
+      </BrowserRouter>
+    </AuthProvider>
   )
 }
 
