@@ -1,8 +1,15 @@
 import React from 'react'
 
-function Sidebar({ zones, predictions, selectedZone }) {
+function Sidebar({ zones, predictions, selectedZone, onZoneSelect }) {
   const getPredictionForZone = (zoneId) => {
     return predictions.find(p => p.zone_id === zoneId)
+  }
+
+  const handleZoneKeyDown = (event, zone) => {
+    if (event.key === 'Enter' || event.key === ' ') {
+      event.preventDefault()
+      onZoneSelect(zone)
+    }
   }
 
   const totalZones = zones.length
@@ -37,10 +44,19 @@ function Sidebar({ zones, predictions, selectedZone }) {
 
       <div className="panel">
         <h3>Zone List</h3>
-        {zones.slice(0, 15).map((zone) => {
+        <p className="zone-list-hint">Click a zone to see its full details.</p>
+        {zones.map((zone) => {
           const pred = getPredictionForZone(zone.zone_id)
+          const isActive = selectedZone?.zone_id === zone.zone_id
           return (
-            <div key={zone.zone_id} className="zone-item">
+            <div
+              key={zone.zone_id}
+              className={`zone-item${isActive ? ' active' : ''}`}
+              role="button"
+              tabIndex={0}
+              onClick={() => onZoneSelect(zone)}
+              onKeyDown={(event) => handleZoneKeyDown(event, zone)}
+            >
               <div className="zone-name">{zone.zone_name}</div>
               <div className="zone-coords">
                 {zone.latitude.toFixed(4)}, {zone.longitude.toFixed(4)}

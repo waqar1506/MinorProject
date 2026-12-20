@@ -4,6 +4,7 @@ import api from './services/api'
 import { AuthProvider, useAuth } from './context/AuthContext'
 import FloodMap from './components/FloodMap'
 import Sidebar from './components/Sidebar'
+import ZoneDetailsModal from './components/ZoneDetailsModal'
 import Login from './pages/Login'
 import Register from './pages/Register'
 
@@ -13,6 +14,7 @@ function Dashboard() {
   const [zones, setZones] = useState([])
   const [predictions, setPredictions] = useState([])
   const [selectedZone, setSelectedZone] = useState(null)
+  const [modalZone, setModalZone] = useState(null)
   const [loading, setLoading] = useState(true)
   const [predicting, setPredicting] = useState(false)
   const [notice, setNotice] = useState('')
@@ -56,6 +58,15 @@ function Dashboard() {
     navigate('/login')
   }
 
+  const handleZoneListSelect = (zone) => {
+    setSelectedZone(zone)
+    setModalZone(zone)
+  }
+
+  const modalPrediction = modalZone
+    ? predictions.find((p) => p.zone_id === modalZone.zone_id)
+    : null
+
   if (loading) {
     return <div className="loading">Loading...</div>
   }
@@ -89,8 +100,14 @@ function Dashboard() {
           zones={zones}
           predictions={predictions}
           selectedZone={selectedZone}
+          onZoneSelect={handleZoneListSelect}
         />
       </div>
+      <ZoneDetailsModal
+        zone={modalZone}
+        prediction={modalPrediction}
+        onClose={() => setModalZone(null)}
+      />
     </div>
   )
 }
