@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: urban-flood-api
+    runtime: python
+    plan: free
+    rootDir: backend
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn app.main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /health
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.11.9
+      - key: SECRET_KEY
+        generateValue: true
+      # Replace with the real Vercel URL after the frontend is deployed.
+      - key: FRONTEND_ORIGINS
+        value: https://your-frontend.vercel.app,http://localhost:5173,http://localhost:5174

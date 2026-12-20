@@ -1,10 +1,20 @@
+import os
+
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
-from app.services.database import engine, Base
+from app.services.database import engine, Base, SessionLocal
+from app.services.seed import seed_if_empty
 from app.routers import zones, predictions, rainfall, drainage, auth
 
 # Create tables
 Base.metadata.create_all(bind=engine)
+
+# Seed the curated dataset on first boot (e.g. a fresh Render deployment)
+db = SessionLocal()
+try:
+    seed_if_empty(db)
+finally:
+    db.close()
 
 app = FastAPI(
     title="Urban Flood Nowcasting System",
@@ -12,10 +22,20 @@ app = FastAPI(
     version="1.0.0"
 )
 
-# CORS
+# CORS: configurable for deployed frontends (Vercel), localhost allowed in dev
+allowed_origins = [
+    origin.strip()
+    for origin in os.getenv(
+        "FRONTEND_ORIGINS",
+        "http://localhost:5173,http://localhost:5174",
+    ).split(",")
+    if origin.strip()
+]
+
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["http://localhost:5173"],
+    allow_origins=allowed_origins,
+    allow_origin_regex=r"https://.*\.vercel\.app",
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],

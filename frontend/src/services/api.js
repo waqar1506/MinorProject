@@ -1,7 +1,9 @@
 import axios from 'axios'
 
+// In development the Vite proxy forwards /api to the backend, so the base URL
+// can stay empty. In production set VITE_API_URL (e.g. https://urban-flood-api.onrender.com).
 const api = axios.create({
-  baseURL: '',
+  baseURL: import.meta.env.VITE_API_URL || '',
   headers: { 'Content-Type': 'application/json' },
 })
 
